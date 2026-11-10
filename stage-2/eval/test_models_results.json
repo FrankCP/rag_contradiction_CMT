@@ -1,0 +1,121 @@
+{
+  "pairs": [
+    [
+      "Marie Curie was born on 7 November 1867 in Warsaw.",
+      "Marie Curie was born on 7 November 1869 in Warsaw.",
+      1,
+      "contradiction (date)"
+    ],
+    [
+      "The Eiffel Tower is 330 metres tall.",
+      "The Eiffel Tower is 300 metres tall.",
+      1,
+      "contradiction (number)"
+    ],
+    [
+      "The novel was written by Leo Tolstoy.",
+      "The novel was written by Fyodor Dostoevsky.",
+      1,
+      "contradiction (name)"
+    ],
+    [
+      "The bridge is open to cars.",
+      "The bridge is not open to cars.",
+      1,
+      "contradiction (negation)"
+    ],
+    [
+      "As of 2020, the city had a population of 1.2 million.",
+      "As of 2025, the city had a population of 1.4 million.",
+      0,
+      "temporal update"
+    ],
+    [
+      "The company was founded in 1998 by two students.",
+      "Two students founded the company in 1998.",
+      0,
+      "paraphrase"
+    ],
+    [
+      "The river flows through three countries.",
+      "The river flows through three countries and is 1,200 km long.",
+      0,
+      "partial overlap"
+    ],
+    [
+      "The museum opens at 9 a.m. on weekdays.",
+      "Penguins live mostly in the Southern Hemisphere.",
+      0,
+      "unrelated"
+    ],
+    [
+      "Moscow is the capital of Russia.",
+      "The capital of Russia is Moscow.",
+      0,
+      "paraphrase"
+    ],
+    [
+      "The film received three Oscar nominations.",
+      "The film received five Oscar nominations.",
+      1,
+      "contradiction (number)"
+    ]
+  ],
+  "results": {
+    "nli_p_contra": [
+      0.99658203125,
+      0.99951171875,
+      0.994140625,
+      0.99853515625,
+      0.0061798095703125,
+      0.00015020370483398438,
+      0.00019824504852294922,
+      0.0002015829086303711,
+      9.059906005859375e-05,
+      0.99658203125
+    ],
+    "minicheck_p_supported": [
+      0.04472016543149948,
+      0.08775880932807922,
+      0.04384399950504303,
+      0.010730783455073833,
+      0.04777681082487106,
+      0.9470595121383667,
+      0.010459240525960922,
+      0.01765095442533493,
+      0.9528545141220093,
+      0.00902832206338644
+    ],
+    "bge_m3_cosine": [
+      0.9712226390838623,
+      0.935875654220581,
+      0.8596104979515076,
+      0.8666055202484131,
+      0.8705745935440063,
+      0.9607400894165039,
+      0.8914495706558228,
+      0.3756621479988098,
+      0.9700617790222168,
+      0.8782275915145874
+    ],
+    "qwen35_conflict": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "seconds": {
+    "nli_p_contra": 9.437171697616577,
+    "minicheck_p_supported": 569.8724987506866,
+    "bge_m3_cosine": 5.919064283370972,
+    "qwen35_conflict": 36.45675206184387
+  },
+  "device": "cuda"
+}
