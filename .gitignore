@@ -2,3 +2,4 @@
 __pycache__/
 *.pyc
 stage-2/eval/ckpts/
+stage-2/app/data/index.npz
