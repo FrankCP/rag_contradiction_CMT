@@ -20,9 +20,11 @@ def embed(texts, batch=16):
     return out
 
 
-def chat(messages, max_tokens=400):
-    r = requests.post(f"{config.OLLAMA_URL}/api/chat",
-                      json={"model": config.LLM_MODEL, "messages": messages, "stream": False, "think": False,
-                            "options": {"temperature": 0.2, "num_predict": max_tokens}}, timeout=600)
+def chat(messages, max_tokens=400, fmt=None, temperature=0.2):
+    body = {"model": config.LLM_MODEL, "messages": messages, "stream": False, "think": False,
+            "options": {"temperature": temperature, "num_predict": max_tokens}}
+    if fmt:
+        body["format"] = fmt
+    r = requests.post(f"{config.OLLAMA_URL}/api/chat", json=body, timeout=600)
     r.raise_for_status()
     return r.json()["message"]["content"].strip()

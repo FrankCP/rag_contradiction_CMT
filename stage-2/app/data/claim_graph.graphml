@@ -1,0 +1,2522 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d5" for="edge" attr.name="date" attr.type="string" />
+  <key id="d4" for="edge" attr.name="source" attr.type="string" />
+  <key id="d3" for="edge" attr.name="time_scope" attr.type="string" />
+  <key id="d2" for="edge" attr.name="attribute" attr.type="string" />
+  <key id="d1" for="node" attr.name="label" attr.type="string" />
+  <key id="d0" for="node" attr.name="kind" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Q649">
+      <data key="d0">entity</data>
+      <data key="d1">Moscow</data>
+    </node>
+    <node id="value:68">
+      <data key="d0">value</data>
+      <data key="d1">68</data>
+    </node>
+    <node id="value:103">
+      <data key="d0">value</data>
+      <data key="d1">103</data>
+    </node>
+    <node id="value:132">
+      <data key="d0">value</data>
+      <data key="d1">132</data>
+    </node>
+    <node id="value:24">
+      <data key="d0">value</data>
+      <data key="d1">24</data>
+    </node>
+    <node id="value:1944-05-01">
+      <data key="d0">value</data>
+      <data key="d1">1 May 1944</data>
+    </node>
+    <node id="value:1947">
+      <data key="d0">value</data>
+      <data key="d1">1947</data>
+    </node>
+    <node id="defence medal moscow">
+      <data key="d0">entity</data>
+      <data key="d1">Medal For the Defence of Moscow</data>
+    </node>
+    <node id="anniversary commemoration medal moscow">
+      <data key="d0">entity</data>
+      <data key="d1">Medal In Commemoration of the 800th Anniversary of Moscow</data>
+    </node>
+    <node id="committee defence soviet state">
+      <data key="d0">entity</data>
+      <data key="d1">Soviet State Committee of Defence</data>
+    </node>
+    <node id="value:moscow">
+      <data key="d0">value</data>
+      <data key="d1">Moscow</data>
+    </node>
+    <node id="army general red staff">
+      <data key="d0">entity</data>
+      <data key="d1">General Staff of the Red Army</data>
+    </node>
+    <node id="Q634190">
+      <data key="d0">entity</data>
+      <data key="d1">State Defense Committee</data>
+    </node>
+    <node id="Q65242938">
+      <data key="d0">entity</data>
+      <data key="d1">MTS</data>
+    </node>
+    <node id="value:2021-03-05">
+      <data key="d0">value</data>
+      <data key="d1">5 March 2021</data>
+    </node>
+    <node id="value:5">
+      <data key="d0">value</data>
+      <data key="d1">metro ring line 5 or close to it</data>
+    </node>
+    <node id="value:pool puddle">
+      <data key="d0">value</data>
+      <data key="d1">pool, puddle</data>
+    </node>
+    <node id="value:wash">
+      <data key="d0">value</data>
+      <data key="d1">to wash</data>
+    </node>
+    <node id="value:drown">
+      <data key="d0">value</data>
+      <data key="d1">to drown</data>
+    </node>
+    <node id="value:dip immerse">
+      <data key="d0">value</data>
+      <data key="d1">to dip, immerse</data>
+    </node>
+    <node id="value:marsh swamp">
+      <data key="d0">value</data>
+      <data key="d1">marsh, swamp</data>
+    </node>
+    <node id="value:bulgaria common macedonia most north russia ukraine">
+      <data key="d0">value</data>
+      <data key="d1">most common in Russia, Bulgaria, Ukraine and North Macedonia</data>
+    </node>
+    <node id="value:claude monet pablo paul picasso works zanne">
+      <data key="d0">value</data>
+      <data key="d1">works by Claude Monet, Paul Cézanne, and Pablo Picasso</data>
+    </node>
+    <node id="Q296">
+      <data key="d0">entity</data>
+      <data key="d1">Claude Monet</data>
+    </node>
+    <node id="value:present">
+      <data key="d0">value</data>
+      <data key="d1">present</data>
+    </node>
+    <node id="Q35548">
+      <data key="d0">entity</data>
+      <data key="d1">Paul Cézanne</data>
+    </node>
+    <node id="Q5593">
+      <data key="d0">entity</data>
+      <data key="d1">Pablo Picasso</data>
+    </node>
+    <node id="value:2024">
+      <data key="d0">value</data>
+      <data key="d1">2024</data>
+    </node>
+    <node id="Q1495293">
+      <data key="d0">entity</data>
+      <data key="d1">Hani Rashid</data>
+    </node>
+    <node id="value:executed">
+      <data key="d0">value</data>
+      <data key="d1">executed by</data>
+    </node>
+    <node id="Q752716">
+      <data key="d0">entity</data>
+      <data key="d1">Asymptote Architecture</data>
+    </node>
+    <node id="value:based new york">
+      <data key="d0">value</data>
+      <data key="d1">New York-based</data>
+    </node>
+    <node id="Q16520">
+      <data key="d0">entity</data>
+      <data key="d1">Busan</data>
+    </node>
+    <node id="value:business center solomon tower world">
+      <data key="d0">value</data>
+      <data key="d1">World Business Center Solomon Tower</data>
+    </node>
+    <node id="Q1519">
+      <data key="d0">entity</data>
+      <data key="d1">Abu Dhabi</data>
+    </node>
+    <node id="value:strata tower">
+      <data key="d0">value</data>
+      <data key="d1">Strata Tower</data>
+    </node>
+    <node id="branch hermitage moscow museum">
+      <data key="d0">entity</data>
+      <data key="d1">Hermitage Museum Moscow branch</data>
+    </node>
+    <node id="value:hani rashid">
+      <data key="d0">value</data>
+      <data key="d1">Hani Rashid</data>
+    </node>
+    <node id="value:based busan">
+      <data key="d0">value</data>
+      <data key="d1">Busan-based</data>
+    </node>
+    <node id="value:abu dhabi">
+      <data key="d0">value</data>
+      <data key="d1">Abu Dhabi</data>
+    </node>
+    <node id="Q181324">
+      <data key="d0">entity</data>
+      <data key="d1">Ostankino Tower</data>
+    </node>
+    <node id="value:1967">
+      <data key="d0">value</data>
+      <data key="d1">1967</data>
+    </node>
+    <node id="value:70-2">
+      <data key="d0">value</data>
+      <data key="d1">seventy-second tallest</data>
+    </node>
+    <node id="value:graduate post studies">
+      <data key="d0">value</data>
+      <data key="d1">post-graduate studies</data>
+    </node>
+    <node id="value:freestanding land structure">
+      <data key="d0">value</data>
+      <data key="d1">freestanding land structure</data>
+    </node>
+    <node id="value:highest">
+      <data key="d0">value</data>
+      <data key="d1">highest</data>
+    </node>
+    <node id="value:postgraduate studies">
+      <data key="d0">value</data>
+      <data key="d1">postgraduate studies</data>
+    </node>
+    <node id="value:2">
+      <data key="d0">value</data>
+      <data key="d1">two</data>
+    </node>
+    <node id="value:2019-11-21">
+      <data key="d0">value</data>
+      <data key="d1">2019-11-21</data>
+    </node>
+    <node id="Q207695">
+      <data key="d0">entity</data>
+      <data key="d1">Zelenograd</data>
+    </node>
+    <node id="value:1958">
+      <data key="d0">value</data>
+      <data key="d1">1958</data>
+    </node>
+    <node id="value:north west">
+      <data key="d0">value</data>
+      <data key="d1">north-west</data>
+    </node>
+    <node id="value:1">
+      <data key="d0">value</data>
+      <data key="d1">first</data>
+    </node>
+    <node id="value:higher significantly">
+      <data key="d0">value</data>
+      <data key="d1">significantly higher</data>
+    </node>
+    <node id="value:frosty more nights than winter">
+      <data key="d0">value</data>
+      <data key="d1">more than on frosty winter nights</data>
+    </node>
+    <node id="Q8473">
+      <data key="d0">entity</data>
+      <data key="d1">military</data>
+    </node>
+    <node id="value:cska">
+      <data key="d0">value</data>
+      <data key="d1">CSKA</data>
+    </node>
+    <node id="Q6589202">
+      <data key="d0">entity</data>
+      <data key="d1">interior ministry</data>
+    </node>
+    <node id="value:dinamo">
+      <data key="d0">value</data>
+      <data key="d1">Dinamo</data>
+    </node>
+    <node id="Q43289885">
+      <data key="d0">entity</data>
+      <data key="d1">Moscow Central Diameters</data>
+    </node>
+    <node id="value:pass railways system through">
+      <data key="d0">value</data>
+      <data key="d1">pass-through railways system</data>
+    </node>
+    <node id="value:bypasses constructing final stations vokzals">
+      <data key="d0">value</data>
+      <data key="d1">constructing bypasses from "vokzals" final stations</data>
+    </node>
+    <node id="Q1765011">
+      <data key="d0">entity</data>
+      <data key="d1">Moscow Railway</data>
+    </node>
+    <node id="value:both intercity suburban travel urban used">
+      <data key="d0">value</data>
+      <data key="d1">used for both intercity and urban-suburban travel</data>
+    </node>
+    <node id="value:across centre line moscow train">
+      <data key="d0">value</data>
+      <data key="d1">train line across Moscow's centre</data>
+    </node>
+    <node id="value:higher nearby often outskirts significantly suburbs than">
+      <data key="d0">value</data>
+      <data key="d1">often significantly higher than in the outskirts and nearby suburbs</data>
+    </node>
+    <node id="armed cska force">
+      <data key="d0">entity</data>
+      <data key="d1">Armed Forces (CSKA)</data>
+    </node>
+    <node id="value:agencies defense level representing team union">
+      <data key="d0">value</data>
+      <data key="d1">Union-level team representing defense agencies</data>
+    </node>
+    <node id="affair dinamo internal ministry">
+      <data key="d0">entity</data>
+      <data key="d1">Ministry of Internal Affairs (Dinamo)</data>
+    </node>
+    <node id="value:agencies enforcing law level representing team union">
+      <data key="d0">value</data>
+      <data key="d1">Union-level team representing law-enforcing agencies</data>
+    </node>
+    <node id="value:1935">
+      <data key="d0">value</data>
+      <data key="d1">1935</data>
+    </node>
+    <node id="value:across center line moscow train">
+      <data key="d0">value</data>
+      <data key="d1">train line across Moscow's center</data>
+    </node>
+    <node id="Q1130019">
+      <data key="d0">entity</data>
+      <data key="d1">Kremlin Wall Necropolis</data>
+    </node>
+    <node id="value:3">
+      <data key="d0">value</data>
+      <data key="d1">3</data>
+    </node>
+    <node id="value:basil cathedral saint">
+      <data key="d0">value</data>
+      <data key="d1">Saint Basil's Cathedral</data>
+    </node>
+    <node id="Q129846">
+      <data key="d0">entity</data>
+      <data key="d1">St. Basil's Cathedral</data>
+    </node>
+    <node id="value:domes elegant onion">
+      <data key="d0">value</data>
+      <data key="d1">elegant onion domes</data>
+    </node>
+    <node id="value:cathedral christ savior">
+      <data key="d0">value</data>
+      <data key="d1">Cathedral of Christ the Savior</data>
+    </node>
+    <node id="value:7">
+      <data key="d0">value</data>
+      <data key="d1">seven consecutive</data>
+    </node>
+    <node id="Q404571">
+      <data key="d0">entity</data>
+      <data key="d1">Kazan Cathedral</data>
+    </node>
+    <node id="value:destroyed">
+      <data key="d0">value</data>
+      <data key="d1">destroyed</data>
+    </node>
+    <node id="Q123192316">
+      <data key="d0">entity</data>
+      <data key="d1">Cathedral of Christ the Savior of the Nikolo-Berlyukovskaya Hermitage</data>
+    </node>
+    <node id="bulvarnoye koltso">
+      <data key="d0">entity</data>
+      <data key="d1">Bulvarnoye Koltso</data>
+    </node>
+    <node id="value:arc horseshoe shaped">
+      <data key="d0">value</data>
+      <data key="d1">horseshoe-shaped arc</data>
+    </node>
+    <node id="value:river yauza">
+      <data key="d0">value</data>
+      <data key="d1">Yauza River</data>
+    </node>
+    <node id="Q4872">
+      <data key="d0">entity</data>
+      <data key="d1">Pushkin Museum of Fine Arts</data>
+    </node>
+    <node id="value:british london museum">
+      <data key="d0">value</data>
+      <data key="d1">British Museum in London</data>
+    </node>
+    <node id="value:agencies defense enforcing law">
+      <data key="d0">value</data>
+      <data key="d1">defense and law-enforcing agencies</data>
+    </node>
+    <node id="Q215705">
+      <data key="d0">entity</data>
+      <data key="d1">Lazar Kaganovich</data>
+    </node>
+    <node id="value:charge">
+      <data key="d0">value</data>
+      <data key="d1">in charge</data>
+    </node>
+    <node id="Q244457">
+      <data key="d0">entity</data>
+      <data key="d1">Subway</data>
+    </node>
+    <node id="value:absorb citizens civilisation ethos rode so stalinist they values would">
+      <data key="d0">value</data>
+      <data key="d1">so that citizens would absorb the values and ethos of Stalinist civilisation as they rode</data>
+    </node>
+    <node id="value:cathedral christ saviour">
+      <data key="d0">value</data>
+      <data key="d1">Cathedral of Christ the Saviour</data>
+    </node>
+    <node id="Q194474">
+      <data key="d0">entity</data>
+      <data key="d1">Cathedral of Christ the Saviour</data>
+    </node>
+    <node id="Q5499">
+      <data key="d0">entity</data>
+      <data key="d1">Moscow Metro</data>
+    </node>
+    <node id="value:absorb citizens civilization ethos rode so stalinist they values would">
+      <data key="d0">value</data>
+      <data key="d1">so that citizens would absorb the values and ethos of Stalinist civilization as they rode</data>
+    </node>
+    <node id="value:1 12">
+      <data key="d0">value</data>
+      <data key="d1">one of 12 Hero Cities</data>
+    </node>
+    <node id="churche moscow">
+      <data key="d0">entity</data>
+      <data key="d1">Moscow churches</data>
+    </node>
+    <node id="value:50">
+      <data key="d0">value</data>
+      <data key="d1">50</data>
+    </node>
+    <node id="value:30">
+      <data key="d0">value</data>
+      <data key="d1">30</data>
+    </node>
+    <node id="value:6">
+      <data key="d0">value</data>
+      <data key="d1">6</data>
+    </node>
+    <node id="value:63">
+      <data key="d0">value</data>
+      <data key="d1">63</data>
+    </node>
+    <node id="Q202163">
+      <data key="d0">entity</data>
+      <data key="d1">Luzhniki Stadium</data>
+    </node>
+    <node id="value:largest">
+      <data key="d0">value</data>
+      <data key="d1">the largest</data>
+    </node>
+    <node id="value:4">
+      <data key="d0">value</data>
+      <data key="d1">four consecutive</data>
+    </node>
+    <node id="value:1980 1998-99 2007-08 2018 7">
+      <data key="d0">value</data>
+      <data key="d1">1998–99 UEFA Cup, 2007–08 UEFA Champions League finals, the 1980 Summer Olympics, and the 2018 FIFA World Cup with 7 games total, including the final</data>
+    </node>
+    <node id="value:2 23500">
+      <data key="d0">value</data>
+      <data key="d1">23,500 m2</data>
+    </node>
+    <node id="value:11">
+      <data key="d0">value</data>
+      <data key="d1">11</data>
+    </node>
+    <node id="value:125">
+      <data key="d0">value</data>
+      <data key="d1">125</data>
+    </node>
+    <node id="value:12">
+      <data key="d0">value</data>
+      <data key="d1">12</data>
+    </node>
+    <node id="value:20">
+      <data key="d0">value</data>
+      <data key="d1">20</data>
+    </node>
+    <node id="Q13164">
+      <data key="d0">entity</data>
+      <data key="d1">Lomonosov Moscow State University</data>
+    </node>
+    <node id="value:30000">
+      <data key="d0">value</data>
+      <data key="d1">over 30,000</data>
+    </node>
+    <node id="value:7000">
+      <data key="d0">value</data>
+      <data key="d1">7,000</data>
+    </node>
+    <node id="value:29">
+      <data key="d0">value</data>
+      <data key="d1">29</data>
+    </node>
+    <node id="value:450">
+      <data key="d0">value</data>
+      <data key="d1">450</data>
+    </node>
+    <node id="value:203">
+      <data key="d0">value</data>
+      <data key="d1">203</data>
+    </node>
+    <node id="Q2351239">
+      <data key="d0">entity</data>
+      <data key="d1">Mordecai Cubitt Cooke</data>
+    </node>
+    <node id="value:2016-09-10">
+      <data key="d0">value</data>
+      <data key="d1">10 September 2016</data>
+    </node>
+    <node id="Q1695289">
+      <data key="d0">entity</data>
+      <data key="d1">Morphological Catalogue of Galaxies</data>
+    </node>
+    <node id="Q615">
+      <data key="d0">entity</data>
+      <data key="d1">Lionel Messi</data>
+    </node>
+    <node id="value:1987-06-24">
+      <data key="d0">value</data>
+      <data key="d1">24 June 1987</data>
+    </node>
+    <node id="value:fe province rosario santa">
+      <data key="d0">value</data>
+      <data key="d1">Rosario, Santa Fe Province</data>
+    </node>
+    <node id="value:3 4">
+      <data key="d0">value</data>
+      <data key="d1">third of four children</data>
+    </node>
+    <node id="Q41500870">
+      <data key="d0">entity</data>
+      <data key="d1">Jorge Messi</data>
+    </node>
+    <node id="value:department head manufacturer pressed steel">
+      <data key="d0">value</data>
+      <data key="d1">head of department at the pressed steel manufacturer</data>
+    </node>
+    <node id="Q140461555">
+      <data key="d0">entity</data>
+      <data key="d1">Celia Cuccittini</data>
+    </node>
+    <node id="value:magnet manufacturing worked workshop">
+      <data key="d0">value</data>
+      <data key="d1">worked in a magnet manufacturing workshop</data>
+    </node>
+    <node id="value:department head">
+      <data key="d0">value</data>
+      <data key="d1">head of department</data>
+    </node>
+    <node id="value:702">
+      <data key="d0">value</data>
+      <data key="d1">702 goals</data>
+    </node>
+    <node id="value:1000">
+      <data key="d0">value</data>
+      <data key="d1">1,000</data>
+    </node>
+    <node id="value:argentina spain">
+      <data key="d0">value</data>
+      <data key="d1">Argentina and Spain</data>
+    </node>
+    <node id="value:2006">
+      <data key="d0">value</data>
+      <data key="d1">At the 2006 FIFA World Cup</data>
+    </node>
+    <node id="Q414">
+      <data key="d0">entity</data>
+      <data key="d1">Argentina</data>
+    </node>
+    <node id="value:39">
+      <data key="d0">value</data>
+      <data key="d1">39</data>
+    </node>
+    <node id="value:18">
+      <data key="d0">value</data>
+      <data key="d1">18-year-old</data>
+    </node>
+    <node id="value:all greatest player time">
+      <data key="d0">value</data>
+      <data key="d1">greatest player of all time</data>
+    </node>
+    <node id="value:best history player">
+      <data key="d0">value</data>
+      <data key="d1">best player in history</data>
+    </node>
+    <node id="value:">
+      <data key="d0">value</data>
+      <data key="d1" />
+    </node>
+    <node id="value:19">
+      <data key="d0">value</data>
+      <data key="d1">19</data>
+    </node>
+    <node id="value:2005">
+      <data key="d0">value</data>
+      <data key="d1">2005</data>
+    </node>
+    <node id="value:beckham david didier drogba eden hazard ller peers rooney superstar thomas wayne">
+      <data key="d0">value</data>
+      <data key="d1">Superstar peers Thomas Müller, Eden Hazard, Wayne Rooney, David Beckham and Didier Drogba</data>
+    </node>
+    <node id="value:longtime luka madrid modri ramos real rivals sergio">
+      <data key="d0">value</data>
+      <data key="d1">Longtime Real Madrid rivals Luka Modrić and Sergio Ramos</data>
+    </node>
+    <node id="value:inter miami">
+      <data key="d0">value</data>
+      <data key="d1">Inter Miami</data>
+    </node>
+    <node id="value:awards back league mvp">
+      <data key="d0">value</data>
+      <data key="d1">back-to-back league MVP awards</data>
+    </node>
+    <node id="Q16844931">
+      <data key="d0">entity</data>
+      <data key="d1">Inter Miami CF</data>
+    </node>
+    <node id="value:back">
+      <data key="d0">value</data>
+      <data key="d1">back-to-back</data>
+    </node>
+    <node id="lionel messi statue">
+      <data key="d0">entity</data>
+      <data key="d1">Lionel Messi statue</data>
+    </node>
+    <node id="value:21 70">
+      <data key="d0">value</data>
+      <data key="d1">70-foot (21-metre)</data>
+    </node>
+    <node id="value:bhumi club kolkata lake sporting sree town">
+      <data key="d0">value</data>
+      <data key="d1">Sree Bhumi Sporting Club in Lake Town, Kolkata</data>
+    </node>
+    <node id="value:2025-12-13">
+      <data key="d0">value</data>
+      <data key="d1">13 December 2025</data>
+    </node>
+    <node id="value:removed">
+      <data key="d0">value</data>
+      <data key="d1">removed</data>
+    </node>
+    <node id="value:left shoulder">
+      <data key="d0">value</data>
+      <data key="d1">left shoulder</data>
+    </node>
+    <node id="value:due instability removed">
+      <data key="d0">value</data>
+      <data key="d1">removed due to instability</data>
+    </node>
+    <node id="value:2009-01">
+      <data key="d0">value</data>
+      <data key="d1">January 2009</data>
+    </node>
+    <node id="value:2002-02">
+      <data key="d0">value</data>
+      <data key="d1">February 2002</data>
+    </node>
+    <node id="value:14">
+      <data key="d0">value</data>
+      <data key="d1">14</data>
+    </node>
+    <node id="value:barcelona ever greatest side youth">
+      <data key="d0">value</data>
+      <data key="d1">Barcelona's greatest-ever youth side</data>
+    </node>
+    <node id="value:bregas cesc gerard piqu">
+      <data key="d0">value</data>
+      <data key="d1">Cesc Fàbregas and Gerard Piqué</data>
+    </node>
+    <node id="value:after broken cheekbone during league match suffering week">
+      <data key="d0">value</data>
+      <data key="d1">a week after suffering a broken cheekbone during a league match</data>
+    </node>
+    <node id="value:10 2">
+      <data key="d0">value</data>
+      <data key="d1">two goals within 10 minutes</data>
+    </node>
+    <node id="value:barcelona">
+      <data key="d0">value</data>
+      <data key="d1">Barcelona</data>
+    </node>
+    <node id="value:daily">
+      <data key="d0">value</data>
+      <data key="d1">daily</data>
+    </node>
+    <node id="value:weekly">
+      <data key="d0">value</data>
+      <data key="d1">weekly</data>
+    </node>
+    <node id="value:91">
+      <data key="d0">value</data>
+      <data key="d1">91</data>
+    </node>
+    <node id="value:672">
+      <data key="d0">value</data>
+      <data key="d1">672</data>
+    </node>
+    <node id="value:474">
+      <data key="d0">value</data>
+      <data key="d1">474</data>
+    </node>
+    <node id="value:61">
+      <data key="d0">value</data>
+      <data key="d1">61</data>
+    </node>
+    <node id="value:0">
+      <data key="d0">value</data>
+      <data key="d1">no goals</data>
+    </node>
+    <node id="value:exit final quarter">
+      <data key="d0">value</data>
+      <data key="d1">quarter-final exit</data>
+    </node>
+    <node id="value:match player">
+      <data key="d0">value</data>
+      <data key="d1">player of the match</data>
+    </node>
+    <node id="value:2022">
+      <data key="d0">value</data>
+      <data key="d1">2022 Finalissima</data>
+    </node>
+    <node id="value:3-0">
+      <data key="d0">value</data>
+      <data key="d1">3–0 win</data>
+    </node>
+    <node id="value:european record">
+      <data key="d0">value</data>
+      <data key="d1">European record</data>
+    </node>
+    <node id="value:all barcelona established himself scorer time top">
+      <data key="d0">value</data>
+      <data key="d1">established himself as Barcelona's all-time top scorer</data>
+    </node>
+    <node id="value:21">
+      <data key="d0">value</data>
+      <data key="d1">21</data>
+    </node>
+    <edge source="Q649" target="value:68" id="Moscow@1366943665#0/0">
+      <data key="d2">museum number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1366943665</data>
+      <data key="d5">before 2026-07-31</data>
+      <data key="d6">Moscow is the heart of the Russian performing arts, including ballet and film, with 68 museums 103 theaters, 132 cinemas and 24 concert halls.</data>
+    </edge>
+    <edge source="Q649" target="value:68" id="Moscow@1367065181#0/0">
+      <data key="d2">museum number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1367065181</data>
+      <data key="d5">before 2026-08-12</data>
+      <data key="d6">Moscow is the heart of the Russian performing arts, including ballet and cinema, with 68 museums 103 theaters, 132 cinemas and 24 concert halls.</data>
+    </edge>
+    <edge source="Q649" target="value:103" id="Moscow@1366943665#0/1">
+      <data key="d2">number theater</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1366943665</data>
+      <data key="d5">before 2026-07-31</data>
+      <data key="d6">Moscow is the heart of the Russian performing arts, including ballet and film, with 68 museums 103 theaters, 132 cinemas and 24 concert halls.</data>
+    </edge>
+    <edge source="Q649" target="value:103" id="Moscow@1367065181#0/1">
+      <data key="d2">number theater</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1367065181</data>
+      <data key="d5">before 2026-08-12</data>
+      <data key="d6">Moscow is the heart of the Russian performing arts, including ballet and cinema, with 68 museums 103 theaters, 132 cinemas and 24 concert halls.</data>
+    </edge>
+    <edge source="Q649" target="value:132" id="Moscow@1366943665#0/2">
+      <data key="d2">cinema number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1366943665</data>
+      <data key="d5">before 2026-07-31</data>
+      <data key="d6">Moscow is the heart of the Russian performing arts, including ballet and film, with 68 museums 103 theaters, 132 cinemas and 24 concert halls.</data>
+    </edge>
+    <edge source="Q649" target="value:132" id="Moscow@1367065181#0/2">
+      <data key="d2">cinema number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1367065181</data>
+      <data key="d5">before 2026-08-12</data>
+      <data key="d6">Moscow is the heart of the Russian performing arts, including ballet and cinema, with 68 museums 103 theaters, 132 cinemas and 24 concert halls.</data>
+    </edge>
+    <edge source="Q649" target="value:24" id="Moscow@1366943665#0/3">
+      <data key="d2">concert hall number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1366943665</data>
+      <data key="d5">before 2026-07-31</data>
+      <data key="d6">Moscow is the heart of the Russian performing arts, including ballet and film, with 68 museums 103 theaters, 132 cinemas and 24 concert halls.</data>
+    </edge>
+    <edge source="Q649" target="value:24" id="Moscow@1367065181#0/3">
+      <data key="d2">concert hall number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1367065181</data>
+      <data key="d5">before 2026-08-12</data>
+      <data key="d6">Moscow is the heart of the Russian performing arts, including ballet and cinema, with 68 museums 103 theaters, 132 cinemas and 24 concert halls.</data>
+    </edge>
+    <edge source="Q649" target="value:1944-05-01" id="Moscow@1367065181#0/4">
+      <data key="d2">date instituted medal</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1367065181</data>
+      <data key="d5">before 2026-08-12</data>
+      <data key="d6">On 1 May 1944, a medal "For the defence of Moscow" and in 1947 another medal "In memory of the 800th anniversary of Moscow" was instituted.</data>
+    </edge>
+    <edge source="Q649" target="value:1947" id="Moscow@1367065181#0/5">
+      <data key="d2">date instituted medal</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1367065181</data>
+      <data key="d5">before 2026-08-12</data>
+      <data key="d6">On 1 May 1944, a medal "For the defence of Moscow" and in 1947 another medal "In memory of the 800th anniversary of Moscow" was instituted.</data>
+    </edge>
+    <edge source="Q649" target="value:moscow" id="Moscow@1369493121#0/1">
+      <data key="d2">location network pilot</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1369493121</data>
+      <data key="d5">before 2026-08-17</data>
+      <data key="d6">MTS announced on 5 March 2021 that they would begin the country's first pilot 5G network in Moscow.</data>
+    </edge>
+    <edge source="Q649" target="value:pool puddle" id="Moscow@1369776112#0/0">
+      <data key="d2">cognate</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1369776112</data>
+      <data key="d5">before 2026-08-21</data>
+      <data key="d6">Its cognates include , "pool, puddle"</data>
+    </edge>
+    <edge source="Q649" target="value:wash" id="Moscow@1369776112#0/1">
+      <data key="d2">cognate</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1369776112</data>
+      <data key="d5">before 2026-08-21</data>
+      <data key="d6">"to wash"</data>
+    </edge>
+    <edge source="Q649" target="value:drown" id="Moscow@1369776112#0/2">
+      <data key="d2">cognate</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1369776112</data>
+      <data key="d5">before 2026-08-21</data>
+      <data key="d6">"to drown"</data>
+    </edge>
+    <edge source="Q649" target="value:dip immerse" id="Moscow@1369776112#0/3">
+      <data key="d2">cognate</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1369776112</data>
+      <data key="d5">before 2026-08-21</data>
+      <data key="d6">"to dip, immerse"</data>
+    </edge>
+    <edge source="Q649" target="value:marsh swamp" id="Moscow@1369776112#0/4">
+      <data key="d2">cognate</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1369776112</data>
+      <data key="d5">before 2026-08-21</data>
+      <data key="d6">Prekmurje Slovene müzga "marsh, swamp."</data>
+    </edge>
+    <edge source="Q649" target="value:bulgaria common macedonia most north russia ukraine" id="Moscow@1369776112#0/5">
+      <data key="d2">prevalence surname</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1369776112</data>
+      <data key="d5">before 2026-08-21</data>
+      <data key="d6">In many Slavic countries Moskov is a surname, most common in Russia, Bulgaria, Ukraine and North Macedonia.</data>
+    </edge>
+    <edge source="Q649" target="value:bulgaria common macedonia most north russia ukraine" id="Moscow@1375162727#3/1">
+      <data key="d2">commonality surname</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">In many Slavic countries Moskov is a surname, most common in Russia, Bulgaria, Ukraine and North Macedonia.</data>
+    </edge>
+    <edge source="Q649" target="value:claude monet pablo paul picasso works zanne" id="Moscow@1369776112#0/6">
+      <data key="d2">art collection</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1369776112</data>
+      <data key="d5">before 2026-08-21</data>
+      <data key="d6">However, it also hosts paintings from every major Western era; works by Claude Monet, Paul Cézanne, and Pablo Picasso are present in the museum's collection.</data>
+    </edge>
+    <edge source="Q649" target="value:2024" id="Moscow@1375152392#0/0">
+      <data key="d2">branch hermitage museum</data>
+      <data key="d3">2024</data>
+      <data key="d4">Moscow@1375152392</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow will get its own branch of the Hermitage Museum in 2024</data>
+    </edge>
+    <edge source="Q649" target="value:2024" id="Moscow@1375157486#0/0">
+      <data key="d2">branch hermitage museum</data>
+      <data key="d3">2024</data>
+      <data key="d4">Moscow@1375157486</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow will get its own branch of the Hermitage Museum in 2024</data>
+    </edge>
+    <edge source="Q649" target="value:5" id="Moscow@1375157930#1/0">
+      <data key="d2">line metro number projected</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157930</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Out of 5 projected lines, the first 2 lines were completed and launched on 2019-11-21.</data>
+    </edge>
+    <edge source="Q649" target="value:5" id="Moscow@1375158355#0/0">
+      <data key="d2">line number projected</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Out of five projected lines</data>
+    </edge>
+    <edge source="Q649" target="value:5" id="Moscow@1375159101#2/1">
+      <data key="d2">metro number ringline</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375159101</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">The terminals are located close to the city center, along with the metro ringline 5 or close to it, and connect to a metro line to the center of town.</data>
+    </edge>
+    <edge source="Q649" target="value:5" id="Moscow@1375162727#3/0">
+      <data key="d2">connected line metro</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The terminals are located close to the city center, along with the metro ring line 5 or close to it, and connect to a metro line to the center of town.</data>
+    </edge>
+    <edge source="Q649" target="value:2" id="Moscow@1375157930#1/1">
+      <data key="d2">completed line metro number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157930</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Out of 5 projected lines, the first 2 lines were completed and launched on 2019-11-21.</data>
+    </edge>
+    <edge source="Q649" target="value:2" id="Moscow@1375158355#0/1">
+      <data key="d2">completed launched line number</data>
+      <data key="d3">21 November 2019</data>
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">the first two were completed and launched on 21 November 2019</data>
+    </edge>
+    <edge source="Q649" target="value:2" id="Moscow@1375161479#5/2">
+      <data key="d2">ball hall number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">2 ball halls</data>
+    </edge>
+    <edge source="Q649" target="value:2019-11-21" id="Moscow@1375157930#1/2">
+      <data key="d2">date launch line metro</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157930</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Out of 5 projected lines, the first 2 lines were completed and launched on 2019-11-21.</data>
+    </edge>
+    <edge source="Q649" target="value:higher significantly" id="Moscow@1375158355#1/0">
+      <data key="d2">between centre difference outskirt temperature</data>
+      <data key="d3">winter</data>
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Temperatures in the centre of Moscow are often significantly higher than in the outskirts and nearby suburbs, especially in winter.</data>
+    </edge>
+    <edge source="Q649" target="value:frosty more nights than winter" id="Moscow@1375158355#1/1">
+      <data key="d2">between centre difference moscow oblast temperature</data>
+      <data key="d3">winter</data>
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The temperature difference between the centre of Moscow and nearby areas of Moscow Oblast can sometimes be more than on frosty winter nights.</data>
+    </edge>
+    <edge source="Q649" target="value:frosty more nights than winter" id="Moscow@1375159101#1/0">
+      <data key="d2">area difference nearby temperature</data>
+      <data key="d3">winter nights</data>
+      <data key="d4">Moscow@1375159101</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">The temperature difference between the center of Moscow and nearby areas of Moscow Oblast can sometimes be more than on frosty winter nights.</data>
+    </edge>
+    <edge source="Q649" target="value:higher nearby often outskirts significantly suburbs than" id="Moscow@1375159101#0/1">
+      <data key="d2">characteristic temperature</data>
+      <data key="d3">especially in winter</data>
+      <data key="d4">Moscow@1375159101</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">Temperatures in the center of Moscow are often significantly higher than in the outskirts and nearby suburbs, especially in winter.</data>
+    </edge>
+    <edge source="Q649" target="value:1935" id="Moscow@1375159101#2/0">
+      <data key="d2">metro start system year</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375159101</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">It started operation in 1935 and immediately became the centerpiece of the transportation system.</data>
+    </edge>
+    <edge source="Q649" target="value:basil cathedral saint" id="Moscow@1375160691#0/1">
+      <data key="d2">cathedral site</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is the site of Saint Basil's Cathedral</data>
+    </edge>
+    <edge source="Q649" target="value:basil cathedral saint" id="Moscow@1375161479#0/1">
+      <data key="d2">cathedral site</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is the site of Saint Basil's Cathedral</data>
+    </edge>
+    <edge source="Q649" target="value:cathedral christ savior" id="Moscow@1375160691#0/3">
+      <data key="d2">cathedral site</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is the site of Saint Basil's Cathedral, with its elegant onion domes, as well as the Cathedral of Christ the Savior</data>
+    </edge>
+    <edge source="Q649" target="value:7" id="Moscow@1375160691#0/4">
+      <data key="d2">cathedral group site</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is the site of Saint Basil's Cathedral, with its elegant onion domes, as well as the Cathedral of Christ the Savior and the Seven Sisters.</data>
+    </edge>
+    <edge source="Q649" target="value:7" id="Moscow@1375161479#0/4">
+      <data key="d2">cathedral group site</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is the site of Saint Basil's Cathedral, with its elegant onion domes, as well as the Cathedral of Christ the Saviour and the Seven Sisters.</data>
+    </edge>
+    <edge source="Q649" target="value:cathedral christ saviour" id="Moscow@1375161479#0/3">
+      <data key="d2">cathedral site</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is the site of Saint Basil's Cathedral, with its elegant onion domes, as well as the Cathedral of Christ the Saviour</data>
+    </edge>
+    <edge source="Q649" target="value:1 12" id="Moscow@1375161479#3/2">
+      <data key="d2">citie hero statu</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is one of twelve Hero Cities</data>
+    </edge>
+    <edge source="Q649" target="value:1 12" id="Moscow@1375162727#0/0">
+      <data key="d2">citie hero statu</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is one of 12 Hero Cities.</data>
+    </edge>
+    <edge source="Q649" target="value:63" id="Moscow@1375161479#4/0">
+      <data key="d2">number stadium</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is home to 63 stadiums</data>
+    </edge>
+    <edge source="Q649" target="value:63" id="Moscow@1375162727#0/4">
+      <data key="d2">count stadium</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is home to 63 stadiums...</data>
+    </edge>
+    <edge source="Q649" target="value:2 23500" id="Moscow@1375161479#5/0">
+      <data key="d2">area surface total</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The total surface of the building is 23,500 m2</data>
+    </edge>
+    <edge source="Q649" target="value:2 23500" id="Moscow@1375162727#1/0">
+      <data key="d2">area surface total</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The total surface of the building is 23,500 m2</data>
+    </edge>
+    <edge source="Q649" target="value:3" id="Moscow@1375161479#5/1">
+      <data key="d2">fitnes number room</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">which include 3 fitness rooms</data>
+    </edge>
+    <edge source="Q649" target="value:11" id="Moscow@1375161479#5/3">
+      <data key="d2">number prefecture</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Local administration is carried out through eleven prefectures</data>
+    </edge>
+    <edge source="Q649" target="value:11" id="Moscow@1375162727#1/1">
+      <data key="d2">number prefecture</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Local administration is carried out through 11 prefectures</data>
+    </edge>
+    <edge source="Q649" target="value:125" id="Moscow@1375161479#5/4">
+      <data key="d2">administration number regional</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">and 125 regional administrations</data>
+    </edge>
+    <edge source="Q649" target="value:125" id="Moscow@1375161479#6/1">
+      <data key="d2">district number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The city of Moscow is divided into twelve administrative okrugs and 125 districts.</data>
+    </edge>
+    <edge source="Q649" target="value:125" id="Moscow@1375162727#1/2">
+      <data key="d2">administration number regional</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">and 125 regional administrations.</data>
+    </edge>
+    <edge source="Q649" target="value:125" id="Moscow@1375162727#2/1">
+      <data key="d2">district number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The city of Moscow is divided into 12 administrative okrugs and 125 districts.</data>
+    </edge>
+    <edge source="Q649" target="value:12" id="Moscow@1375161479#6/0">
+      <data key="d2">administrative number okrug</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The city of Moscow is divided into twelve administrative okrugs and 125 districts.</data>
+    </edge>
+    <edge source="Q649" target="value:12" id="Moscow@1375162727#2/0">
+      <data key="d2">administrative number okrug</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The city of Moscow is divided into 12 administrative okrugs and 125 districts.</data>
+    </edge>
+    <edge source="Q649" target="value:20" id="Moscow@1375161479#6/2">
+      <data key="d2">population</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow's Mayor Sergey Sobyanin lauded the expansion that will help Moscow and the neighboring region, a "mega-city" of twenty million people, to develop "harmonically".</data>
+    </edge>
+    <edge source="Q649" target="value:20" id="Moscow@1375162727#2/2">
+      <data key="d2">population</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow's Mayor Sergey Sobyanin lauded the expansion that will help Moscow and the neighboring region, a "mega-city" of 20 million people, to develop "harmonically".</data>
+    </edge>
+    <edge source="Q649" target="value:50" id="Moscow@1375162727#0/1">
+      <data key="d2">churche operating</data>
+      <data key="d3">1959</data>
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Of Moscow's 50 churches operating in 1959...</data>
+    </edge>
+    <edge source="Q649" target="value:30" id="Moscow@1375162727#0/2">
+      <data key="d2">churche closed</data>
+      <data key="d3">1959</data>
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Of Moscow's 50 churches operating in 1959, 30 were closed...</data>
+    </edge>
+    <edge source="Q649" target="value:6" id="Moscow@1375162727#0/3">
+      <data key="d2">churche demolished</data>
+      <data key="d3">1959</data>
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">...and six demolished.</data>
+    </edge>
+    <edge source="defence medal moscow" target="value:1944-05-01" id="Moscow@1368991416#0/0">
+      <data key="d2">date instituted</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1368991416</data>
+      <data key="d5">before 2026-08-12</data>
+      <data key="d6">On 1 May 1944, a Medal "For the Defence of Moscow" and in 1947 another Medal "In Commemoration of the 800th Anniversary of Moscow" was instituted.</data>
+    </edge>
+    <edge source="anniversary commemoration medal moscow" target="value:1947" id="Moscow@1368991416#0/1">
+      <data key="d2">date instituted</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1368991416</data>
+      <data key="d5">before 2026-08-12</data>
+      <data key="d6">On 1 May 1944, a Medal "For the Defence of Moscow" and in 1947 another Medal "In Commemoration of the 800th Anniversary of Moscow" was instituted.</data>
+    </edge>
+    <edge source="committee defence soviet state" target="value:moscow" id="Moscow@1368991416#0/2">
+      <data key="d2">location</data>
+      <data key="d3">World War II</data>
+      <data key="d4">Moscow@1368991416</data>
+      <data key="d5">before 2026-08-12</data>
+      <data key="d6">During World War II, the Soviet State Committee of Defence and the General Staff of the Red Army were located in Moscow.</data>
+    </edge>
+    <edge source="army general red staff" target="value:moscow" id="Moscow@1368991416#0/3">
+      <data key="d2">location</data>
+      <data key="d3">World War II</data>
+      <data key="d4">Moscow@1368991416</data>
+      <data key="d5">before 2026-08-12</data>
+      <data key="d6">During World War II, the Soviet State Committee of Defence and the General Staff of the Red Army were located in Moscow.</data>
+    </edge>
+    <edge source="army general red staff" target="value:moscow" id="Moscow@1368991549#0/1">
+      <data key="d2">location</data>
+      <data key="d3">World War II</data>
+      <data key="d4">Moscow@1368991549</data>
+      <data key="d5">before 2026-08-15</data>
+      <data key="d6">During World War II, the State Defense Committee and the General Staff of the Red Army were located in Moscow.</data>
+    </edge>
+    <edge source="Q634190" target="value:moscow" id="Moscow@1368991549#0/0">
+      <data key="d2">location</data>
+      <data key="d3">World War II</data>
+      <data key="d4">Moscow@1368991549</data>
+      <data key="d5">before 2026-08-15</data>
+      <data key="d6">During World War II, the State Defense Committee and the General Staff of the Red Army were located in Moscow.</data>
+    </edge>
+    <edge source="Q65242938" target="value:2021-03-05" id="Moscow@1368991549#0/2">
+      <data key="d2">announcement date</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1368991549</data>
+      <data key="d5">before 2026-08-15</data>
+      <data key="d6">The cellphone service provider MTS announced on 5 March 2021, that they would begin the country's first pilot 5G network in Moscow.</data>
+    </edge>
+    <edge source="Q65242938" target="value:2021-03-05" id="Moscow@1369493121#0/0">
+      <data key="d2">date launch network</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1369493121</data>
+      <data key="d5">before 2026-08-17</data>
+      <data key="d6">MTS announced on 5 March 2021 that they would begin the country's first pilot 5G network in Moscow.</data>
+    </edge>
+    <edge source="Q65242938" target="value:5" id="Moscow@1368991549#0/3">
+      <data key="d2">project type</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1368991549</data>
+      <data key="d5">before 2026-08-15</data>
+      <data key="d6">The cellphone service provider MTS announced on 5 March 2021, that they would begin the country's first pilot 5G network in Moscow.</data>
+    </edge>
+    <edge source="Q296" target="value:present" id="Moscow@1370536208#0/0">
+      <data key="d2">collection museum presence</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1370536208</data>
+      <data key="d5">2026-08-21</data>
+      <data key="d6">works by Claude Monet, Paul Cézanne, and Pablo Picasso are present in the museum's collection.</data>
+    </edge>
+    <edge source="Q35548" target="value:present" id="Moscow@1370536208#0/1">
+      <data key="d2">collection museum presence</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1370536208</data>
+      <data key="d5">2026-08-21</data>
+      <data key="d6">works by Claude Monet, Paul Cézanne, and Pablo Picasso are present in the museum's collection.</data>
+    </edge>
+    <edge source="Q5593" target="value:present" id="Moscow@1370536208#0/2">
+      <data key="d2">collection museum presence</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1370536208</data>
+      <data key="d5">2026-08-21</data>
+      <data key="d6">works by Claude Monet, Paul Cézanne, and Pablo Picasso are present in the museum's collection.</data>
+    </edge>
+    <edge source="Q1495293" target="value:executed" id="Moscow@1375152392#0/1">
+      <data key="d2">role</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375152392</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">to be executed by Hani Rashid</data>
+    </edge>
+    <edge source="Q752716" target="value:based new york" id="Moscow@1375152392#0/2">
+      <data key="d2">location</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375152392</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">co-founder of New York-based 'Asymptote Architecture'</data>
+    </edge>
+    <edge source="Q752716" target="value:based new york" id="Moscow@1375157486#0/2">
+      <data key="d2">location</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157486</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">co-founder of New York-based 'Asymptote Architecture'</data>
+    </edge>
+    <edge source="Q16520" target="value:business center solomon tower world" id="Moscow@1375152392#0/3">
+      <data key="d2">building name</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375152392</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">the Busan-based World Business Center Solomon Tower</data>
+    </edge>
+    <edge source="Q16520" target="value:based busan" id="Moscow@1375157486#0/3">
+      <data key="d2">busines center location solomon tower world</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157486</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">the Busan-based World Business Center Solomon Tower</data>
+    </edge>
+    <edge source="Q1519" target="value:strata tower" id="Moscow@1375152392#0/4">
+      <data key="d2">building name</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375152392</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">and the Strata Tower in Abu-Dhabi</data>
+    </edge>
+    <edge source="Q1519" target="value:abu dhabi" id="Moscow@1375157486#0/4">
+      <data key="d2">location strata tower</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157486</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">and the Strata Tower in Abu Dhabi</data>
+    </edge>
+    <edge source="branch hermitage moscow museum" target="value:hani rashid" id="Moscow@1375157486#0/1">
+      <data key="d2">executor project</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157486</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">to be executed by Hani Rashid</data>
+    </edge>
+    <edge source="Q181324" target="value:1967" id="Moscow@1375157486#1/0">
+      <data key="d2">completion year</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157486</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">when it was completed in 1967</data>
+    </edge>
+    <edge source="Q181324" target="value:1967" id="Moscow@1375157930#0/0">
+      <data key="d2">completion year</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157930</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">when it was completed in 1967</data>
+    </edge>
+    <edge source="Q181324" target="value:70-2" id="Moscow@1375157486#1/1">
+      <data key="d2">height ranking world</data>
+      <data key="d3">today</data>
+      <data key="d4">Moscow@1375157486</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">today remains the world's seventy-second tallest</data>
+    </edge>
+    <edge source="Q181324" target="value:70-2" id="Moscow@1375157930#0/1">
+      <data key="d2">height ranking world</data>
+      <data key="d3">today</data>
+      <data key="d4">Moscow@1375157930</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">today remains the world's seventy-second tallest</data>
+    </edge>
+    <edge source="Q181324" target="value:graduate post studies" id="Moscow@1375157486#1/2">
+      <data key="d2">course offered</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157486</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">It offers courses for post-graduate studies.</data>
+    </edge>
+    <edge source="Q181324" target="value:freestanding land structure" id="Moscow@1375157930#0/2">
+      <data key="d2">structure type</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157930</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">highest freestanding land structure</data>
+    </edge>
+    <edge source="Q181324" target="value:highest" id="Moscow@1375157930#0/3">
+      <data key="d2">height previou ranking world</data>
+      <data key="d3">1967</data>
+      <data key="d4">Moscow@1375157930</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">was the highest freestanding land structure in the world</data>
+    </edge>
+    <edge source="Q181324" target="value:postgraduate studies" id="Moscow@1375157930#0/4">
+      <data key="d2">course offered</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375157930</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">It offers courses for postgraduate studies</data>
+    </edge>
+    <edge source="Q207695" target="value:1958" id="Moscow@1375158355#0/2">
+      <data key="d2">built year</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The city of Zelenograd was built in 1958</data>
+    </edge>
+    <edge source="Q207695" target="value:1958" id="Moscow@1375159101#0/0">
+      <data key="d2">built year</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375159101</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">The city of Zelenograd was built in 1958 at from the city center to the north-west</data>
+    </edge>
+    <edge source="Q207695" target="value:north west" id="Moscow@1375158355#0/3">
+      <data key="d2">centre city location relative</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">from the city centre to the north-west</data>
+    </edge>
+    <edge source="Q207695" target="value:1" id="Moscow@1375158355#0/4">
+      <data key="d2">administrative statu</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">and incorporated as one of Moscow's administrative okrugs</data>
+    </edge>
+    <edge source="Q8473" target="value:cska" id="Moscow@1375158355#2/0">
+      <data key="d2">full name</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">two of the best Union-level teams represented defence and law-enforcing agencies: the Armed Forces (CSKA) and the Ministry of Internal Affairs (Dinamo).</data>
+    </edge>
+    <edge source="Q6589202" target="value:dinamo" id="Moscow@1375158355#2/1">
+      <data key="d2">full name</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">two of the best Union-level teams represented defence and law-enforcing agencies: the Armed Forces (CSKA) and the Ministry of Internal Affairs (Dinamo).</data>
+    </edge>
+    <edge source="Q43289885" target="value:pass railways system through" id="Moscow@1375158355#4/0">
+      <data key="d2">railway system type</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Another system, which forms "genuine S-Bahn" as in "suburbia-city-suburbia"-designed railway, is the Moscow Central Diameters, a pass-through railways system</data>
+    </edge>
+    <edge source="Q43289885" target="value:pass railways system through" id="Moscow@1375159101#3/0">
+      <data key="d2">railway system type</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375159101</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">Another system, which forms "genuine S-Bahn" as in "suburbia-city-suburbia"-designed railway, is the Moscow Central Diameters, a pass-through railways system</data>
+    </edge>
+    <edge source="Q43289885" target="value:bypasses constructing final stations vokzals" id="Moscow@1375158355#4/1">
+      <data key="d2">construction method</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">created by constructing bypasses from "vokzals" final stations</data>
+    </edge>
+    <edge source="Q43289885" target="value:bypasses constructing final stations vokzals" id="Moscow@1375159101#3/1">
+      <data key="d2">construction method</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375159101</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">created by constructing bypasses from "vokzals" final stations</data>
+    </edge>
+    <edge source="Q43289885" target="value:across centre line moscow train" id="Moscow@1375158355#4/3">
+      <data key="d2">design route</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">forming a train line across Moscow's centre</data>
+    </edge>
+    <edge source="Q43289885" target="value:across center line moscow train" id="Moscow@1375159101#3/3">
+      <data key="d2">design route</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375159101</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">forming a train line across Moscow's center</data>
+    </edge>
+    <edge source="Q1765011" target="value:both intercity suburban travel urban used" id="Moscow@1375158355#4/2">
+      <data key="d2">before modification usage</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375158355</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">used for both intercity and urban-suburban travel before</data>
+    </edge>
+    <edge source="Q1765011" target="value:both intercity suburban travel urban used" id="Moscow@1375159101#3/2">
+      <data key="d2">before modification usage</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375159101</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">used for both intercity and urban-suburban travel before</data>
+    </edge>
+    <edge source="armed cska force" target="value:agencies defense level representing team union" id="Moscow@1375159101#1/1">
+      <data key="d2">organization type</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375159101</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">Because sports organisations in the Soviet Union were once highly centralized, two of the best Union-level teams represented defense and law-enforcing agencies: the Armed Forces (CSKA) and the Ministry of Internal Affairs (Dinamo).</data>
+    </edge>
+    <edge source="armed cska force" target="value:agencies defense enforcing law" id="Moscow@1375160691#2/1">
+      <data key="d2">represented</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Because sports organisations in the Soviet Union were once highly centralized, two of the best Union-level teams represented defense and law-enforcing agencies: the Armed Forces (CSKA) and the Ministry of Internal Affairs (Dinamo).</data>
+    </edge>
+    <edge source="armed cska force" target="value:agencies defense enforcing law" id="Moscow@1375161479#2/1">
+      <data key="d2">represented</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Because sports organizations in the Soviet Union were once highly centralized, two of the best Union-level teams represented defense and law-enforcing agencies: the Armed Forces (CSKA) and the Ministry of Internal Affairs (Dinamo).</data>
+    </edge>
+    <edge source="affair dinamo internal ministry" target="value:agencies enforcing law level representing team union" id="Moscow@1375159101#1/2">
+      <data key="d2">organization type</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375159101</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">Because sports organisations in the Soviet Union were once highly centralized, two of the best Union-level teams represented defense and law-enforcing agencies: the Armed Forces (CSKA) and the Ministry of Internal Affairs (Dinamo).</data>
+    </edge>
+    <edge source="affair dinamo internal ministry" target="value:agencies defense enforcing law" id="Moscow@1375160691#2/2">
+      <data key="d2">represented</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Because sports organisations in the Soviet Union were once highly centralized, two of the best Union-level teams represented defense and law-enforcing agencies: the Armed Forces (CSKA) and the Ministry of Internal Affairs (Dinamo).</data>
+    </edge>
+    <edge source="affair dinamo internal ministry" target="value:agencies defense enforcing law" id="Moscow@1375161479#2/2">
+      <data key="d2">represented</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Because sports organizations in the Soviet Union were once highly centralized, two of the best Union-level teams represented defense and law-enforcing agencies: the Armed Forces (CSKA) and the Ministry of Internal Affairs (Dinamo).</data>
+    </edge>
+    <edge source="Q1130019" target="value:3" id="Moscow@1375160691#0/0">
+      <data key="d2">east gate number side square</data>
+      <data key="d3">17th century</data>
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Three square gates existed on the east side of the Kremlin wall, which in the 17th century, were known as Konstantino-Eleninsky, Spassky, Nikolsky</data>
+    </edge>
+    <edge source="Q1130019" target="value:3" id="Moscow@1375161479#0/0">
+      <data key="d2">east gate number side square</data>
+      <data key="d3">17th century</data>
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Three square gates existed on the east side of the Kremlin wall, which in the 17th century, were known as Konstantino-Eleninsky, Spassky, Nikolsky</data>
+    </edge>
+    <edge source="Q129846" target="value:domes elegant onion" id="Moscow@1375160691#0/2">
+      <data key="d2">feature</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is the site of Saint Basil's Cathedral, with its elegant onion domes</data>
+    </edge>
+    <edge source="Q129846" target="value:domes elegant onion" id="Moscow@1375161479#0/2">
+      <data key="d2">feature</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Moscow is the site of Saint Basil's Cathedral, with its elegant onion domes</data>
+    </edge>
+    <edge source="Q404571" target="value:destroyed" id="Moscow@1375160691#1/0">
+      <data key="d2">statu</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Many of the city's churches, which in most cases were some of Moscow's oldest and most prominent buildings, were destroyed; some notable examples include the Kazan Cathedral and the Cathedral of Christ the Savior.</data>
+    </edge>
+    <edge source="Q404571" target="value:destroyed" id="Moscow@1375161479#1/0">
+      <data key="d2">statu</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Many of the city's churches, which in most cases were some of Moscow's oldest and most prominent buildings, were destroyed; some notable examples include the Kazan Cathedral and the Cathedral of Christ the Saviour.</data>
+    </edge>
+    <edge source="Q123192316" target="value:destroyed" id="Moscow@1375160691#1/1">
+      <data key="d2">statu</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Many of the city's churches, which in most cases were some of Moscow's oldest and most prominent buildings, were destroyed; some notable examples include the Kazan Cathedral and the Cathedral of Christ the Savior.</data>
+    </edge>
+    <edge source="bulvarnoye koltso" target="value:arc horseshoe shaped" id="Moscow@1375160691#1/2">
+      <data key="d2">shape</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The Bulvarnoye Koltso is technically not a ring; it does not form a complete circle, but instead a horseshoe-shaped arc that begins at the Cathedral of Christ the Savior and ends at the Yauza River.</data>
+    </edge>
+    <edge source="bulvarnoye koltso" target="value:arc horseshoe shaped" id="Moscow@1375161479#1/2">
+      <data key="d2">shape</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The Bulvarnoye Koltso is technically not a ring; it does not form a complete circle, but instead a horseshoe-shaped arc that begins at the Cathedral of Christ the Saviour and ends at the Yauza River.</data>
+    </edge>
+    <edge source="bulvarnoye koltso" target="value:cathedral christ savior" id="Moscow@1375160691#1/3">
+      <data key="d2">point start</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The Bulvarnoye Koltso is technically not a ring; it does not form a complete circle, but instead a horseshoe-shaped arc that begins at the Cathedral of Christ the Savior and ends at the Yauza River.</data>
+    </edge>
+    <edge source="bulvarnoye koltso" target="value:river yauza" id="Moscow@1375160691#1/4">
+      <data key="d2">end point</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The Bulvarnoye Koltso is technically not a ring; it does not form a complete circle, but instead a horseshoe-shaped arc that begins at the Cathedral of Christ the Savior and ends at the Yauza River.</data>
+    </edge>
+    <edge source="bulvarnoye koltso" target="value:river yauza" id="Moscow@1375161479#1/4">
+      <data key="d2">end point</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The Bulvarnoye Koltso is technically not a ring; it does not form a complete circle, but instead a horseshoe-shaped arc that begins at the Cathedral of Christ the Saviour and ends at the Yauza River.</data>
+    </edge>
+    <edge source="bulvarnoye koltso" target="value:cathedral christ saviour" id="Moscow@1375161479#1/3">
+      <data key="d2">point start</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The Bulvarnoye Koltso is technically not a ring; it does not form a complete circle, but instead a horseshoe-shaped arc that begins at the Cathedral of Christ the Saviour and ends at the Yauza River.</data>
+    </edge>
+    <edge source="Q4872" target="value:british london museum" id="Moscow@1375160691#2/0">
+      <data key="d2">similar</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The Pushkin Museum is similar to the British Museum in London in that its halls are a cross-section of exhibits on world civilisations, with many copies of ancient sculptures.</data>
+    </edge>
+    <edge source="Q4872" target="value:british london museum" id="Moscow@1375161479#2/0">
+      <data key="d2">similar</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The Pushkin Museum is similar to the British Museum in London in that its halls are a cross-section of exhibits on world civilizations, with many copies of ancient sculptures.</data>
+    </edge>
+    <edge source="Q215705" target="value:charge" id="Moscow@1375160691#3/0">
+      <data key="d2">role</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Lazar Kaganovich was in charge</data>
+    </edge>
+    <edge source="Q215705" target="value:charge" id="Moscow@1375161479#3/0">
+      <data key="d2">role</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Lazar Kaganovich was in charge</data>
+    </edge>
+    <edge source="Q244457" target="value:absorb citizens civilisation ethos rode so stalinist they values would" id="Moscow@1375160691#3/1">
+      <data key="d2">design purpose</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375160691</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">he designed the subway so that citizens would absorb the values and ethos of Stalinist civilisation as they rode</data>
+    </edge>
+    <edge source="Q194474" target="value:destroyed" id="Moscow@1375161479#1/1">
+      <data key="d2">statu</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Many of the city's churches, which in most cases were some of Moscow's oldest and most prominent buildings, were destroyed; some notable examples include the Kazan Cathedral and the Cathedral of Christ the Saviour.</data>
+    </edge>
+    <edge source="Q5499" target="value:absorb citizens civilization ethos rode so stalinist they values would" id="Moscow@1375161479#3/1">
+      <data key="d2">design purpose</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">he designed the subway so that citizens would absorb the values and ethos of Stalinist civilization as they rode</data>
+    </edge>
+    <edge source="Q5499" target="value:12" id="Moscow@1375161479#6/7">
+      <data key="d2">line number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Today, the Moscow Metro comprises twelve lines, mostly underground with a total of 203 stations.</data>
+    </edge>
+    <edge source="Q5499" target="value:12" id="Moscow@1375162727#2/7">
+      <data key="d2">line number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Today, the Moscow Metro comprises 12 lines, mostly underground with a total of 203 stations.</data>
+    </edge>
+    <edge source="Q5499" target="value:203" id="Moscow@1375161479#6/8">
+      <data key="d2">number station</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Today, the Moscow Metro comprises twelve lines, mostly underground with a total of 203 stations.</data>
+    </edge>
+    <edge source="Q5499" target="value:203" id="Moscow@1375162727#2/8">
+      <data key="d2">number station</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Today, the Moscow Metro comprises 12 lines, mostly underground with a total of 203 stations.</data>
+    </edge>
+    <edge source="churche moscow" target="value:50" id="Moscow@1375161479#3/3">
+      <data key="d2">number operating</data>
+      <data key="d3">1959</data>
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Of Moscow's fifty churches operating in 1959</data>
+    </edge>
+    <edge source="churche moscow" target="value:30" id="Moscow@1375161479#3/4">
+      <data key="d2">closed number</data>
+      <data key="d3">1959</data>
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Of Moscow's fifty churches operating in 1959, thirty were closed</data>
+    </edge>
+    <edge source="churche moscow" target="value:6" id="Moscow@1375161479#3/5">
+      <data key="d2">demolished number</data>
+      <data key="d3">1959</data>
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">Of Moscow's fifty churches operating in 1959, thirty were closed and six demolished</data>
+    </edge>
+    <edge source="Q202163" target="value:largest" id="Moscow@1375161479#4/1">
+      <data key="d2">largest moscow stadium</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">of which Luzhniki Stadium is the largest</data>
+    </edge>
+    <edge source="Q202163" target="value:largest" id="Moscow@1375162727#0/5">
+      <data key="d2">largest moscow stadium</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">...of which Luzhniki Stadium is the largest...</data>
+    </edge>
+    <edge source="Q202163" target="value:4" id="Moscow@1375161479#4/2">
+      <data key="d2">among europe rank stadium</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">and the 4th biggest in Europe</data>
+    </edge>
+    <edge source="Q202163" target="value:4" id="Moscow@1375162727#0/6">
+      <data key="d2">europe rank size</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">...and the 4th biggest in Europe...</data>
+    </edge>
+    <edge source="Q202163" target="value:1980 1998-99 2007-08 2018 7" id="Moscow@1375161479#4/3">
+      <data key="d2">event hosted</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">(it hosted the 1998–99 UEFA Cup, 2007–08 UEFA Champions League finals, the 1980 Summer Olympics, and the 2018 FIFA World Cup with 7 games total, including the final)</data>
+    </edge>
+    <edge source="Q202163" target="value:1980 1998-99 2007-08 2018 7" id="Moscow@1375162727#0/7">
+      <data key="d2">event hosted</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">...(it hosted the 1998–99 UEFA Cup, 2007–08 UEFA Champions League finals, the 1980 Summer Olympics, and the 2018 FIFA World Cup with 7 games total, including the final).</data>
+    </edge>
+    <edge source="Q13164" target="value:30000" id="Moscow@1375161479#6/3">
+      <data key="d2">number student undergraduate</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The university has over 30,000 undergraduate and 7,000 postgraduate students, who have a choice of twenty-nine faculties and 450 departments for study.</data>
+    </edge>
+    <edge source="Q13164" target="value:30000" id="Moscow@1375162727#2/3">
+      <data key="d2">number student undergraduate</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The university has over 30,000 undergraduate and 7,000 postgraduate students, who have a choice of 29 faculties and 450 departments for study.</data>
+    </edge>
+    <edge source="Q13164" target="value:7000" id="Moscow@1375161479#6/4">
+      <data key="d2">number postgraduate student</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The university has over 30,000 undergraduate and 7,000 postgraduate students, who have a choice of twenty-nine faculties and 450 departments for study.</data>
+    </edge>
+    <edge source="Q13164" target="value:7000" id="Moscow@1375162727#2/4">
+      <data key="d2">number postgraduate student</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The university has over 30,000 undergraduate and 7,000 postgraduate students, who have a choice of 29 faculties and 450 departments for study.</data>
+    </edge>
+    <edge source="Q13164" target="value:29" id="Moscow@1375161479#6/5">
+      <data key="d2">facultie number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The university has over 30,000 undergraduate and 7,000 postgraduate students, who have a choice of twenty-nine faculties and 450 departments for study.</data>
+    </edge>
+    <edge source="Q13164" target="value:29" id="Moscow@1375162727#2/5">
+      <data key="d2">facultie number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The university has over 30,000 undergraduate and 7,000 postgraduate students, who have a choice of 29 faculties and 450 departments for study.</data>
+    </edge>
+    <edge source="Q13164" target="value:450" id="Moscow@1375161479#6/6">
+      <data key="d2">department number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375161479</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The university has over 30,000 undergraduate and 7,000 postgraduate students, who have a choice of twenty-nine faculties and 450 departments for study.</data>
+    </edge>
+    <edge source="Q13164" target="value:450" id="Moscow@1375162727#2/6">
+      <data key="d2">department number</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375162727</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">The university has over 30,000 undergraduate and 7,000 postgraduate students, who have a choice of 29 faculties and 450 departments for study.</data>
+    </edge>
+    <edge source="Q2351239" target="value:2016-09-10" id="Moscow@1375163120#0/0">
+      <data key="d2">date opening passenger use</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375163120</data>
+      <data key="d5">before 2026-09-16</data>
+      <data key="d6">M.C.C. was opened for passenger use on 10 September 2016.</data>
+    </edge>
+    <edge source="Q1695289" target="value:2016-09-10" id="Moscow@1375163232#0/0">
+      <data key="d2">date opening passenger use</data>
+      <data key="d3" />
+      <data key="d4">Moscow@1375163232</data>
+      <data key="d5">2026-09-16</data>
+      <data key="d6">MCC was opened for passenger use on 10 September 2016.</data>
+    </edge>
+    <edge source="Q615" target="value:1987-06-24" id="Lionel Messi@1361898448#0/0">
+      <data key="d2">birth date</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1361898448</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">Lionel Andrés Messi was born on 24 June 1987 in Rosario, Santa Fe Province</data>
+    </edge>
+    <edge source="Q615" target="value:1987-06-24" id="Lionel Messi@1362000697#0/0">
+      <data key="d2">birth date</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362000697</data>
+      <data key="d5">2026-07-01</data>
+      <data key="d6">Lionel Andrés Messi was born on 24 June 1987 in Rosario, Santa Fe Province</data>
+    </edge>
+    <edge source="Q615" target="value:fe province rosario santa" id="Lionel Messi@1361898448#0/1">
+      <data key="d2">birthplace</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1361898448</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">Lionel Andrés Messi was born on 24 June 1987 in Rosario, Santa Fe Province</data>
+    </edge>
+    <edge source="Q615" target="value:fe province rosario santa" id="Lionel Messi@1362000697#0/1">
+      <data key="d2">birthplace</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362000697</data>
+      <data key="d5">2026-07-01</data>
+      <data key="d6">Lionel Andrés Messi was born on 24 June 1987 in Rosario, Santa Fe Province</data>
+    </edge>
+    <edge source="Q615" target="value:3 4" id="Lionel Messi@1361898448#0/2">
+      <data key="d2">birth order</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1361898448</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">Lionel Andrés Messi was born on 24 June 1987 in Rosario, Santa Fe Province, the third of four children</data>
+    </edge>
+    <edge source="Q615" target="value:3 4" id="Lionel Messi@1362000697#0/2">
+      <data key="d2">birth order</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362000697</data>
+      <data key="d5">2026-07-01</data>
+      <data key="d6">Lionel Andrés Messi was born on 24 June 1987 in Rosario, Santa Fe Province, the third of four children</data>
+    </edge>
+    <edge source="Q615" target="value:702" id="Lionel Messi@1362049209#0/0">
+      <data key="d2">all club european football goalscorer highest time</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">A goal against Nice saw him surpass Cristiano Ronaldo as the all-time highest goalscorer in European club football with 702 goals</data>
+    </edge>
+    <edge source="Q615" target="value:702" id="Lionel Messi@1362089112#0/0">
+      <data key="d2">all club european football goalscorer highest time</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">A goal against Nice saw him surpass Cristiano Ronaldo as the all-time highest goalscorer in European club football with 702 goals</data>
+    </edge>
+    <edge source="Q615" target="value:1000" id="Lionel Messi@1362049209#0/1">
+      <data key="d2">career club contribution direct goal level</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">during the match, he also achieved 1,000 career direct goal contributions at club level.</data>
+    </edge>
+    <edge source="Q615" target="value:1000" id="Lionel Messi@1362089112#0/1">
+      <data key="d2">career club contribution goal level</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">during the match, he also achieved 1,000 career goal contributions (goals scored and assists served) at the club level.</data>
+    </edge>
+    <edge source="Q615" target="value:argentina spain" id="Lionel Messi@1362049209#0/2">
+      <data key="d2">citizenship</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">As a citizen of both Argentina and Spain, Messi has been eligible to play for both national teams.</data>
+    </edge>
+    <edge source="Q615" target="value:argentina spain" id="Lionel Messi@1362089112#0/2">
+      <data key="d2">citizenship</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">As a citizen of both Argentina and Spain, Messi was eligible to play for both national teams.</data>
+    </edge>
+    <edge source="Q615" target="value:2006" id="Lionel Messi@1362049209#1/0">
+      <data key="d2">argentina cup player represent score world youngest</data>
+      <data key="d3">2006</data>
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">At the 2006 FIFA World Cup, he became the youngest player to represent and score for Argentina in the World Cup</data>
+    </edge>
+    <edge source="Q615" target="value:2" id="Lionel Messi@1362049209#1/1">
+      <data key="d2">against debut goal match montenegro scored serbia</data>
+      <data key="d3">2006</data>
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">At the 2006 FIFA World Cup, he became the youngest player to represent and score for Argentina in the World Cup, where he scored on his debut in the second match, against Serbia and Montenegro.</data>
+    </edge>
+    <edge source="Q615" target="value:2" id="Lionel Messi@1362143669#2/0">
+      <data key="d2">after goal mask removing scored</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362143669</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">When the mask became a hindrance, Messi took it off and scored two goals in 10 minutes.</data>
+    </edge>
+    <edge source="Q615" target="value:2" id="Lionel Messi@1362509849#0/1">
+      <data key="d2">assist provided</data>
+      <data key="d3">2022</data>
+      <data key="d4">Lionel Messi@1362509849</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">He led Argentina to another victory over Italy at the 2022 Finalissima, where he was named player of the match, providing two assists in the 3–0 win.</data>
+    </edge>
+    <edge source="Q615" target="value:1" id="Lionel Messi@1362049209#1/2">
+      <data key="d2">am copa goal rica</data>
+      <data key="d3">2019</data>
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">The next year, Messi made only a single goal and one assist in the 2019 Copa América.</data>
+    </edge>
+    <edge source="Q615" target="value:1" id="Lionel Messi@1362049209#1/3">
+      <data key="d2">am assist copa rica</data>
+      <data key="d3">2019</data>
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">The next year, Messi made only a single goal and one assist in the 2019 Copa América.</data>
+    </edge>
+    <edge source="Q615" target="value:1" id="Lionel Messi@1362089112#1/0">
+      <data key="d2">am copa goal rica</data>
+      <data key="d3">2019</data>
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">The next year, Messi contributed one goal and one assist at the 2019 Copa América.</data>
+    </edge>
+    <edge source="Q615" target="value:1" id="Lionel Messi@1362089112#3/3">
+      <data key="d2">achieved cup mls team victory</data>
+      <data key="d3">2025</data>
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">He joined the Major League Soccer club Inter Miami in July 2023, and led them to their first MLS Cup victory in 2025</data>
+    </edge>
+    <edge source="Q615" target="value:39" id="Lionel Messi@1362049209#1/5">
+      <data key="d2">am appearance copa rica tournament</data>
+      <data key="d3">2024</data>
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">In 2024, Argentina won the Copa América for a second consecutive time, with Messi setting a new record for most appearances at Copa América tournaments with 39.</data>
+    </edge>
+    <edge source="Q615" target="value:39" id="Lionel Messi@1362089112#1/1">
+      <data key="d2">am appearance copa rica tournament</data>
+      <data key="d3">2024</data>
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">In 2024, Argentina won the Copa América for a second consecutive time, with Messi setting a new record for most appearances at Copa América tournaments, with 39.</data>
+    </edge>
+    <edge source="Q615" target="value:18" id="Lionel Messi@1362049209#2/0">
+      <data key="d2">cup goal world</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">On 22 June, following a brace against Austria in a 2–0 win, Messi surpassed Miroslav Klose and then Marta to become the all-time leading World Cup goalscorer of any gender, with 18 career World Cup goals.</data>
+    </edge>
+    <edge source="Q615" target="value:18" id="Lionel Messi@1362049209#3/0">
+      <data key="d2">age commented him ronaldinho when</data>
+      <data key="d3">2005</data>
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">Shortly after teammate Ronaldinho won the 2005 Ballon d'Or, he commented, "I'm not even the best at Barça" in reference to his 18-year-old protégé.</data>
+    </edge>
+    <edge source="Q615" target="value:18" id="Lionel Messi@1362089112#1/2">
+      <data key="d2">cup goal world</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">On 22 June, after scoring two goals against Austria in a 2–0 win, Messi surpassed Miroslav Klose and Marta to become the all-time leading World Cup goalscorer of any gender, with 18 career World Cup goals.</data>
+    </edge>
+    <edge source="Q615" target="value:18" id="Lionel Messi@1362089112#2/3">
+      <data key="d2">age remark time</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">in reference to the 18-year-old Messi.</data>
+    </edge>
+    <edge source="Q615" target="value:7" id="Lionel Messi@1362049209#2/1">
+      <data key="d2">cup matche scored world</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">On 27 June, after scoring a free-kick in a 3–1 win against Jordan in Argentina's final group match, Messi became the first player to score in seven consecutive World Cup matches.</data>
+    </edge>
+    <edge source="Q615" target="value:7" id="Lionel Messi@1362089112#2/1">
+      <data key="d2">cup goal matche world</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">becoming the first player to score in seven consecutive World Cup matches.</data>
+    </edge>
+    <edge source="Q615" target="value:all greatest player time" id="Lionel Messi@1362049209#3/1">
+      <data key="d2">peer recognition</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">Superstar peers Thomas Müller, Eden Hazard, Wayne Rooney, David Beckham and Didier Drogba lauded Messi as the greatest player of all time, or the best of his generation.</data>
+    </edge>
+    <edge source="Q615" target="value:best history player" id="Lionel Messi@1362049209#3/2">
+      <data key="d2">peer recognition</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">Longtime Real Madrid rivals Luka Modrić and Sergio Ramos both proclaimed Messi the best player in history.</data>
+    </edge>
+    <edge source="Q615" target="value:" id="Lionel Messi@1362089112#0/3">
+      <data key="d2">argentina cup player represent score world youngest</data>
+      <data key="d3">2006</data>
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">At the 2006 FIFA World Cup, he became the youngest player to represent and score for Argentina at the World Cup</data>
+    </edge>
+    <edge source="Q615" target="value:19" id="Lionel Messi@1362089112#2/0">
+      <data key="d2">cup goal world</data>
+      <data key="d3">27 June</data>
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">On 27 June, Messi scored his 19th career World Cup goal during a 3–1 win against Jordan in the group stage</data>
+    </edge>
+    <edge source="Q615" target="value:19" id="Lionel Messi@1362454645#0/3">
+      <data key="d2">cup fifa goal most world</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362454645</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">His records include most goals in the FIFA World Cup (19)</data>
+    </edge>
+    <edge source="Q615" target="value:2005" id="Lionel Messi@1362089112#2/2">
+      <data key="d2">ballon year</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">After winning the 2005 Ballon d'Or</data>
+    </edge>
+    <edge source="Q615" target="value:beckham david didier drogba eden hazard ller peers rooney superstar thomas wayne" id="Lionel Messi@1362089112#3/0">
+      <data key="d2">all greatest lauded peer player time</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">Superstar peers Thomas Müller, Eden Hazard, Wayne Rooney, David Beckham and Didier Drogba have lauded Messi as the greatest player of all time, or the best of his generation.</data>
+    </edge>
+    <edge source="Q615" target="value:longtime luka madrid modri ramos real rivals sergio" id="Lionel Messi@1362089112#3/1">
+      <data key="d2">best history peer player proclaimed</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">Longtime Real Madrid rivals Luka Modrić and Sergio Ramos have both proclaimed Messi the best player in history.</data>
+    </edge>
+    <edge source="Q615" target="value:inter miami" id="Lionel Messi@1362089112#3/2">
+      <data key="d2">club joined</data>
+      <data key="d3">July 2023</data>
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">He joined the Major League Soccer club Inter Miami in July 2023</data>
+    </edge>
+    <edge source="Q615" target="value:inter miami" id="Lionel Messi@1362140913#0/0">
+      <data key="d2">club joined</data>
+      <data key="d3">2023</data>
+      <data key="d4">Lionel Messi@1362140913</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">He joined the Major League Soccer club Inter Miami in 2023</data>
+    </edge>
+    <edge source="Q615" target="value:awards back league mvp" id="Lionel Messi@1362089112#3/4">
+      <data key="d2">award league mvp won</data>
+      <data key="d3">2024 and 2025</data>
+      <data key="d4">Lionel Messi@1362089112</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">while also winning back-to-back league MVP awards in 2024 and 2025.</data>
+    </edge>
+    <edge source="Q615" target="value:back" id="Lionel Messi@1362140913#0/2">
+      <data key="d2">award league mvp</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362140913</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">while also winning back-to-back league MVP awards in 2024 and 2025</data>
+    </edge>
+    <edge source="Q615" target="value:left shoulder" id="Lionel Messi@1362140913#1/0">
+      <data key="d2">location tattoo</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362140913</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">Messi enjoys a close relationship with his immediate family members, particularly his mother, Celia, whose face he has tattooed on his left shoulder.</data>
+    </edge>
+    <edge source="Q615" target="value:left shoulder" id="Lionel Messi@1362143669#0/3">
+      <data key="d2">location tattoo</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362143669</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">Messi has a close relationship with his immediate family members, particularly his mother, Celia, whose face is tattooed on his left shoulder.</data>
+    </edge>
+    <edge source="Q615" target="value:21 70" id="Lionel Messi@1362143669#0/0">
+      <data key="d2">height statue</data>
+      <data key="d3">December 2025</data>
+      <data key="d4">Lionel Messi@1362143669</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">In December 2025, during Messi's tour of India, a 70-foot (21-metre) statue of him holding the World Cup trophy was unveiled at the Sree Bhumi Sporting Club in Lake Town, Kolkata.</data>
+    </edge>
+    <edge source="Q615" target="value:due instability removed" id="Lionel Messi@1362143669#0/1">
+      <data key="d2">statue statu</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362143669</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">The statue was later removed due to instability.</data>
+    </edge>
+    <edge source="Q615" target="value:2009-01" id="Lionel Messi@1362143669#0/2">
+      <data key="d2">confirmation date romance</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362143669</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">After keeping their relationship private for a year, Messi confirmed their romance in an interview in January 2009.</data>
+    </edge>
+    <edge source="Q615" target="value:2002-02" id="Lionel Messi@1362143669#1/0">
+      <data key="d2">date enrollment federation football royal spanish</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362143669</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">After a year at Barcelona's youth academy, La Masia, Messi was finally enrolled in the Royal Spanish Football Federation (RFEF) in February 2002.</data>
+    </edge>
+    <edge source="Q615" target="value:2002-02" id="Lionel Messi@1362144585#0/0">
+      <data key="d2">date enrollment federation football royal spanish</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362144585</data>
+      <data key="d5">2026-07-02</data>
+      <data key="d6">After a year at Barcelona's youth academy, La Masia, Messi was enrolled in the Royal Spanish Football Federation (RFEF) in February 2002.</data>
+    </edge>
+    <edge source="Q615" target="value:14" id="Lionel Messi@1362143669#1/1">
+      <data key="d2">age completed growth hormone therapy when</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362143669</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">After completing his growth hormone therapy at 14, Messi became an integral part of the "Baby Dream Team", Barcelona's greatest-ever youth side.</data>
+    </edge>
+    <edge source="Q615" target="value:14" id="Lionel Messi@1362144585#0/1">
+      <data key="d2">age completed growth hormone therapy when</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362144585</data>
+      <data key="d5">2026-07-02</data>
+      <data key="d6">After completing his growth hormone therapy at age 14, Messi became an integral part of the "Baby Dream Team", which has been lauded as Barcelona's greatest-ever youth team.</data>
+    </edge>
+    <edge source="Q615" target="value:barcelona ever greatest side youth" id="Lionel Messi@1362143669#1/2">
+      <data key="d2">affiliation team</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362143669</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">After completing his growth hormone therapy at 14, Messi became an integral part of the "Baby Dream Team", Barcelona's greatest-ever youth side.</data>
+    </edge>
+    <edge source="Q615" target="value:bregas cesc gerard piqu" id="Lionel Messi@1362144585#0/2">
+      <data key="d2">befriended teammate</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362144585</data>
+      <data key="d5">2026-07-02</data>
+      <data key="d6">He could now play in all competitions, and he quickly befriended his teammates, including Cesc Fàbregas and Gerard Piqué.</data>
+    </edge>
+    <edge source="Q615" target="value:after broken cheekbone during league match suffering week" id="Lionel Messi@1362144585#1/0">
+      <data key="d2">broken cheekbone incident</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362144585</data>
+      <data key="d5">2026-07-02</data>
+      <data key="d6">A week after suffering a broken cheekbone during a league match, Messi was allowed to play on the condition that he wear a protective plastic mask.</data>
+    </edge>
+    <edge source="Q615" target="value:10 2" id="Lionel Messi@1362144585#1/1">
+      <data key="d2">after goal mask removing scored</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362144585</data>
+      <data key="d5">2026-07-02</data>
+      <data key="d6">When the mask became a hindrance, Messi took it off and scored two goals within 10 minutes.</data>
+    </edge>
+    <edge source="Q615" target="value:barcelona" id="Lionel Messi@1362144585#2/0">
+      <data key="d2">choice club end season</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362144585</data>
+      <data key="d5">2026-07-02</data>
+      <data key="d6">At the end of the season, he received an offer to join the English football club Arsenal, but he chose to remain in Barcelona.</data>
+    </edge>
+    <edge source="Q615" target="value:daily" id="Lionel Messi@1362144585#2/1">
+      <data key="d2">frequency reserve team training</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362144585</data>
+      <data key="d5">2026-07-02</data>
+      <data key="d6">His performance impressed the technical staff, and he subsequently began training daily with the club's reserve team, Barcelona B, as well as weekly with the first team.</data>
+    </edge>
+    <edge source="Q615" target="value:weekly" id="Lionel Messi@1362144585#2/2">
+      <data key="d2">frequency team training</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362144585</data>
+      <data key="d5">2026-07-02</data>
+      <data key="d6">His performance impressed the technical staff, and he subsequently began training daily with the club's reserve team, Barcelona B, as well as weekly with the first team.</data>
+    </edge>
+    <edge source="Q615" target="value:91" id="Lionel Messi@1362454645#0/0">
+      <data key="d2">calendar goal most year</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362454645</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">His records include most goals in a calendar year (91)</data>
+    </edge>
+    <edge source="Q615" target="value:91" id="Lionel Messi@1362456063#0/0">
+      <data key="d2">calendar goal most year</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362456063</data>
+      <data key="d5">2026-07-04</data>
+      <data key="d6">His records include most goals in a calendar year (91)</data>
+    </edge>
+    <edge source="Q615" target="value:91" id="Lionel Messi@1363040442#0/0">
+      <data key="d2">calendar goal most year</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1363040442</data>
+      <data key="d5">before 2026-07-07</data>
+      <data key="d6">His records include most goals in a calendar year (91)</data>
+    </edge>
+    <edge source="Q615" target="value:91" id="Lionel Messi@1363042213#0/0">
+      <data key="d2">calendar goal most year</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1363042213</data>
+      <data key="d5">2026-07-07</data>
+      <data key="d6">His records include most goals in a calendar year (91)</data>
+    </edge>
+    <edge source="Q615" target="value:672" id="Lionel Messi@1362454645#0/1">
+      <data key="d2">club goal most single</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362454645</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">His records include most goals for a single club (672 for Barcelona)</data>
+    </edge>
+    <edge source="Q615" target="value:672" id="Lionel Messi@1362456063#0/1">
+      <data key="d2">club goal most single</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362456063</data>
+      <data key="d5">2026-07-04</data>
+      <data key="d6">His records include most goals for a single club (672 for Barcelona)</data>
+    </edge>
+    <edge source="Q615" target="value:672" id="Lionel Messi@1363040442#0/1">
+      <data key="d2">club goal most single</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1363040442</data>
+      <data key="d5">before 2026-07-07</data>
+      <data key="d6">His records include most goals for a single club (672 for Barcelona)</data>
+    </edge>
+    <edge source="Q615" target="value:672" id="Lionel Messi@1363042213#0/1">
+      <data key="d2">club goal most single</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1363042213</data>
+      <data key="d5">2026-07-07</data>
+      <data key="d6">His records include most goals for a single club (672 for Barcelona)</data>
+    </edge>
+    <edge source="Q615" target="value:474" id="Lionel Messi@1362454645#0/2">
+      <data key="d2">goal la liga most</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362454645</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">His records include most goals in La Liga (474)</data>
+    </edge>
+    <edge source="Q615" target="value:474" id="Lionel Messi@1362456063#0/2">
+      <data key="d2">goal la liga most</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362456063</data>
+      <data key="d5">2026-07-04</data>
+      <data key="d6">His records include most goals in La Liga (474)</data>
+    </edge>
+    <edge source="Q615" target="value:474" id="Lionel Messi@1363040442#0/2">
+      <data key="d2">goal la liga most</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1363040442</data>
+      <data key="d5">before 2026-07-07</data>
+      <data key="d6">His records include most goals in La Liga (474)</data>
+    </edge>
+    <edge source="Q615" target="value:474" id="Lionel Messi@1363042213#0/2">
+      <data key="d2">goal la liga most</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1363042213</data>
+      <data key="d5">2026-07-07</data>
+      <data key="d6">His records include most goals in La Liga (474)</data>
+    </edge>
+    <edge source="Q615" target="value:61" id="Lionel Messi@1362454645#0/4">
+      <data key="d2">assist football international most</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362454645</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">His records include most assists in international football (61)</data>
+    </edge>
+    <edge source="Q615" target="value:61" id="Lionel Messi@1362456063#0/4">
+      <data key="d2">assist football international most</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362456063</data>
+      <data key="d5">2026-07-04</data>
+      <data key="d6">His records include most assists in international football (61)</data>
+    </edge>
+    <edge source="Q615" target="value:61" id="Lionel Messi@1363040442#0/4">
+      <data key="d2">assist football international most</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1363040442</data>
+      <data key="d5">before 2026-07-07</data>
+      <data key="d6">His records include most assists in international football (61)</data>
+    </edge>
+    <edge source="Q615" target="value:61" id="Lionel Messi@1363042213#0/4">
+      <data key="d2">assist football international most</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1363042213</data>
+      <data key="d5">2026-07-07</data>
+      <data key="d6">His records include most assists in international football (61)</data>
+    </edge>
+    <edge source="Q615" target="value:20" id="Lionel Messi@1362456063#0/3">
+      <data key="d2">cup fifa goal most world</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362456063</data>
+      <data key="d5">2026-07-04</data>
+      <data key="d6">His records include most goals in the FIFA World Cup (20)</data>
+    </edge>
+    <edge source="Q615" target="value:20" id="Lionel Messi@1362510121#1/0">
+      <data key="d2">cup match win world</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362510121</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">bringing his career tallies of both World Cup match wins and World Cup goals to 20.</data>
+    </edge>
+    <edge source="Q615" target="value:20" id="Lionel Messi@1362510121#1/1">
+      <data key="d2">cup goal world</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362510121</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">bringing his career tallies of both World Cup match wins and World Cup goals to 20.</data>
+    </edge>
+    <edge source="Q615" target="value:20" id="Lionel Messi@1362527709#0/0">
+      <data key="d2">cup goal world</data>
+      <data key="d3">2010</data>
+      <data key="d4">Lionel Messi@1362527709</data>
+      <data key="d5">2026-07-04</data>
+      <data key="d6">In the first knockout round of the tournament, Messi scored in his eighth consecutive match as Argentina defeated Cape Verde 3–2, bringing his career tallies in the World Cup to 20 match wins and 20 goals.</data>
+    </edge>
+    <edge source="Q615" target="value:20" id="Lionel Messi@1362527709#0/1">
+      <data key="d2">cup match win world</data>
+      <data key="d3">2010</data>
+      <data key="d4">Lionel Messi@1362527709</data>
+      <data key="d5">2026-07-04</data>
+      <data key="d6">In the first knockout round of the tournament, Messi scored in his eighth consecutive match as Argentina defeated Cape Verde 3–2, bringing his career tallies in the World Cup to 20 match wins and 20 goals.</data>
+    </edge>
+    <edge source="Q615" target="value:20" id="Lionel Messi@1363040442#0/3">
+      <data key="d2">cup fifa goal most world</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1363040442</data>
+      <data key="d5">before 2026-07-07</data>
+      <data key="d6">His records include most goals in the FIFA World Cup (20)</data>
+    </edge>
+    <edge source="Q615" target="value:6" id="Lionel Messi@1362461008#0/0">
+      <data key="d2">goal league scored</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362461008</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">However, he had an underwhelming season, scoring just 6 goals in the league.</data>
+    </edge>
+    <edge source="Q615" target="value:6" id="Lionel Messi@1362461220#0/0">
+      <data key="d2">goal league scored</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362461220</data>
+      <data key="d5">2026-07-04</data>
+      <data key="d6">Overall, he had an underwhelming season, scoring 6 goals in the league.</data>
+    </edge>
+    <edge source="Q615" target="value:0" id="Lionel Messi@1362472915#0/0">
+      <data key="d2">goal scored</data>
+      <data key="d3">2011 Copa America</data>
+      <data key="d4">Lionel Messi@1362472915</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">Argentina built their team around Messi ahead of the 2011 Copa América, although Messi scored no goals during the tournament.</data>
+    </edge>
+    <edge source="Q615" target="value:0" id="Lionel Messi@1362509586#0/0">
+      <data key="d2">goal scored</data>
+      <data key="d3">2010 FIFA World Cup</data>
+      <data key="d4">Lionel Messi@1362509586</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">although Messi scored no goals during either tournament</data>
+    </edge>
+    <edge source="Q615" target="value:0" id="Lionel Messi@1362509586#0/1">
+      <data key="d2">goal scored</data>
+      <data key="d3">2011 Copa América</data>
+      <data key="d4">Lionel Messi@1362509586</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">although Messi scored no goals during either tournament</data>
+    </edge>
+    <edge source="Q615" target="value:0" id="Lionel Messi@1362527709#0/2">
+      <data key="d2">am copa goal rica</data>
+      <data key="d3">2011</data>
+      <data key="d4">Lionel Messi@1362527709</data>
+      <data key="d5">2026-07-04</data>
+      <data key="d6">Argentina built their team around Messi ahead of the 2010 FIFA World Cup and 2011 Copa América; Messi scored no goals during either tournament, as the team suffered quarter-final exits on both occasions.</data>
+    </edge>
+    <edge source="Q615" target="value:0" id="Lionel Messi@1362527709#0/3">
+      <data key="d2">cup goal world</data>
+      <data key="d3">2010</data>
+      <data key="d4">Lionel Messi@1362527709</data>
+      <data key="d5">2026-07-04</data>
+      <data key="d6">Argentina built their team around Messi ahead of the 2010 FIFA World Cup and 2011 Copa América; Messi scored no goals during either tournament, as the team suffered quarter-final exits on both occasions.</data>
+    </edge>
+    <edge source="Q615" target="value:exit final quarter" id="Lionel Messi@1362509586#0/2">
+      <data key="d2">result tournament</data>
+      <data key="d3">2010 FIFA World Cup</data>
+      <data key="d4">Lionel Messi@1362509586</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">suffering quarter-final exits on both occasions</data>
+    </edge>
+    <edge source="Q615" target="value:exit final quarter" id="Lionel Messi@1362509586#0/3">
+      <data key="d2">result tournament</data>
+      <data key="d3">2011 Copa América</data>
+      <data key="d4">Lionel Messi@1362509586</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">suffering quarter-final exits on both occasions</data>
+    </edge>
+    <edge source="Q615" target="value:match player" id="Lionel Messi@1362509586#0/4">
+      <data key="d2">award received</data>
+      <data key="d3">2022 Finalissima</data>
+      <data key="d4">Lionel Messi@1362509586</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">where he was named player of the match</data>
+    </edge>
+    <edge source="Q615" target="value:2022" id="Lionel Messi@1362509849#0/0">
+      <data key="d2">match player</data>
+      <data key="d3">2022</data>
+      <data key="d4">Lionel Messi@1362509849</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">He led Argentina to another victory over Italy at the 2022 Finalissima, where he was named player of the match, providing two assists in the 3–0 win.</data>
+    </edge>
+    <edge source="Q615" target="value:3-0" id="Lionel Messi@1362509849#0/2">
+      <data key="d2">contribution final score</data>
+      <data key="d3">2022</data>
+      <data key="d4">Lionel Messi@1362509849</data>
+      <data key="d5">before 2026-07-04</data>
+      <data key="d6">He led Argentina to another victory over Italy at the 2022 Finalissima, where he was named player of the match, providing two assists in the 3–0 win.</data>
+    </edge>
+    <edge source="Q615" target="value:4" id="Lionel Messi@1362830208#0/0">
+      <data key="d2">ballon win</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362830208</data>
+      <data key="d5">before 2026-07-07</data>
+      <data key="d6">This resulted in Messi winning the first of four consecutive Ballon d'Ors</data>
+    </edge>
+    <edge source="Q615" target="value:4" id="Lionel Messi@1362965615#0/0">
+      <data key="d2">ballon win</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362965615</data>
+      <data key="d5">2026-07-07</data>
+      <data key="d6">This resulted in Messi winning the first of four consecutive Ballons d'Or</data>
+    </edge>
+    <edge source="Q615" target="value:european record" id="Lionel Messi@1362830208#0/1">
+      <data key="d2">goal record season</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362830208</data>
+      <data key="d5">before 2026-07-07</data>
+      <data key="d6">and by the 2011–12 season he had set the European record for most goals in a season</data>
+    </edge>
+    <edge source="Q615" target="value:european record" id="Lionel Messi@1362965615#0/1">
+      <data key="d2">goal record season</data>
+      <data key="d3">2011–12</data>
+      <data key="d4">Lionel Messi@1362965615</data>
+      <data key="d5">2026-07-07</data>
+      <data key="d6">and by the 2011–12 season he had set the European record for most goals in a season</data>
+    </edge>
+    <edge source="Q615" target="value:all barcelona established himself scorer time top" id="Lionel Messi@1362830208#0/2">
+      <data key="d2">all barcelona scorer statu time top</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362830208</data>
+      <data key="d5">before 2026-07-07</data>
+      <data key="d6">and established himself as Barcelona's all-time top scorer</data>
+    </edge>
+    <edge source="Q615" target="value:all barcelona established himself scorer time top" id="Lionel Messi@1362965615#0/2">
+      <data key="d2">all barcelona scorer statu time top</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362965615</data>
+      <data key="d5">2026-07-07</data>
+      <data key="d6">and established himself as Barcelona's all-time top scorer</data>
+    </edge>
+    <edge source="Q615" target="value:21" id="Lionel Messi@1363042213#0/3">
+      <data key="d2">cup fifa goal most world</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1363042213</data>
+      <data key="d5">2026-07-07</data>
+      <data key="d6">His records include most goals in the FIFA World Cup (21)</data>
+    </edge>
+    <edge source="Q41500870" target="value:department head manufacturer pressed steel" id="Lionel Messi@1361898448#0/3">
+      <data key="d2">occupation</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1361898448</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">Jorge Messi, head of department at the pressed steel manufacturer in Villa Constitución</data>
+    </edge>
+    <edge source="Q41500870" target="value:department head" id="Lionel Messi@1362000697#0/3">
+      <data key="d2">job title</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362000697</data>
+      <data key="d5">2026-07-01</data>
+      <data key="d6">Jorge Messi, head of department at the Acindar pressed steel manufacturer in Villa Constitución</data>
+    </edge>
+    <edge source="Q140461555" target="value:magnet manufacturing worked workshop" id="Lionel Messi@1361898448#0/4">
+      <data key="d2">occupation</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1361898448</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">and his wife Celia Cuccittini, who worked in a magnet manufacturing workshop</data>
+    </edge>
+    <edge source="Q140461555" target="value:magnet manufacturing worked workshop" id="Lionel Messi@1362000697#0/4">
+      <data key="d2">job title</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362000697</data>
+      <data key="d5">2026-07-01</data>
+      <data key="d6">and his wife Celia Cuccittini, who worked in a magnet manufacturing workshop</data>
+    </edge>
+    <edge source="Q414" target="value:2" id="Lionel Messi@1362049209#1/4">
+      <data key="d2">am copa rica win</data>
+      <data key="d3">2024</data>
+      <data key="d4">Lionel Messi@1362049209</data>
+      <data key="d5">before 2026-07-01</data>
+      <data key="d6">In 2024, Argentina won the Copa América for a second consecutive time</data>
+    </edge>
+    <edge source="Q16844931" target="value:1" id="Lionel Messi@1362140913#0/1">
+      <data key="d2">cup mls victorie</data>
+      <data key="d3">2025</data>
+      <data key="d4">Lionel Messi@1362140913</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">He joined the Major League Soccer club Inter Miami in 2023 and led them to their first MLS Cup victory in 2025</data>
+    </edge>
+    <edge source="lionel messi statue" target="value:21 70" id="Lionel Messi@1362140913#0/3">
+      <data key="d2">height</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362140913</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">a 70-foot (21-metre) statue of Messi holding the World Cup trophy was unveiled</data>
+    </edge>
+    <edge source="lionel messi statue" target="value:bhumi club kolkata lake sporting sree town" id="Lionel Messi@1362140913#0/4">
+      <data key="d2">location</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362140913</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">unveiled at the Sree Bhumi Sporting Club in Lake Town, Kolkata</data>
+    </edge>
+    <edge source="lionel messi statue" target="value:2025-12-13" id="Lionel Messi@1362140913#0/5">
+      <data key="d2">date unveiling</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362140913</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">On 13 December 2025, during Messi's tour of India</data>
+    </edge>
+    <edge source="lionel messi statue" target="value:removed" id="Lionel Messi@1362140913#0/6">
+      <data key="d2">statu</data>
+      <data key="d3" />
+      <data key="d4">Lionel Messi@1362140913</data>
+      <data key="d5">before 2026-07-02</data>
+      <data key="d6">However, the statue was removed due to its instability with the wind.</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,168 @@
+{
+ "Abu Dhabi": {
+  "id": "Q1519",
+  "label": "Abu Dhabi"
+ },
+ "Abu-Dhabi": {
+  "id": "Q1519",
+  "label": "Abu Dhabi"
+ },
+ "Argentina": {
+  "id": "Q414",
+  "label": "Argentina"
+ },
+ "Armed Forces": {
+  "id": "Q8473",
+  "label": "military"
+ },
+ "Armed Forces (CSKA)": null,
+ "Asymptote Architecture": {
+  "id": "Q752716",
+  "label": "Asymptote Architecture"
+ },
+ "Bulvarnoye Koltso": null,
+ "Busan": {
+  "id": "Q16520",
+  "label": "Busan"
+ },
+ "Cathedral of Christ the Savior": {
+  "id": "Q123192316",
+  "label": "Cathedral of Christ the Savior of the Nikolo-Berlyukovskaya Hermitage"
+ },
+ "Cathedral of Christ the Saviour": {
+  "id": "Q194474",
+  "label": "Cathedral of Christ the Saviour"
+ },
+ "Celia Cuccittini": {
+  "id": "Q140461555",
+  "label": "Celia Cuccittini"
+ },
+ "Claude Monet": {
+  "id": "Q296",
+  "label": "Claude Monet"
+ },
+ "General Staff of the Red Army": null,
+ "Hani Rashid": {
+  "id": "Q1495293",
+  "label": "Hani Rashid"
+ },
+ "Hermitage Museum Moscow branch": null,
+ "Inter Miami": {
+  "id": "Q16844931",
+  "label": "Inter Miami CF"
+ },
+ "Jorge Messi": {
+  "id": "Q41500870",
+  "label": "Jorge Messi"
+ },
+ "Kazan Cathedral": {
+  "id": "Q404571",
+  "label": "Kazan Cathedral"
+ },
+ "Kremlin wall": {
+  "id": "Q1130019",
+  "label": "Kremlin Wall Necropolis"
+ },
+ "Lazar Kaganovich": {
+  "id": "Q215705",
+  "label": "Lazar Kaganovich"
+ },
+ "Lionel Andrés Messi": {
+  "id": "Q615",
+  "label": "Lionel Messi"
+ },
+ "Lionel Messi": {
+  "id": "Q615",
+  "label": "Lionel Messi"
+ },
+ "Lionel Messi statue": null,
+ "Luzhniki Stadium": {
+  "id": "Q202163",
+  "label": "Luzhniki Stadium"
+ },
+ "M.C.C.": {
+  "id": "Q2351239",
+  "label": "Mordecai Cubitt Cooke"
+ },
+ "MCC": {
+  "id": "Q1695289",
+  "label": "Morphological Catalogue of Galaxies"
+ },
+ "MTS": {
+  "id": "Q65242938",
+  "label": "MTS"
+ },
+ "Medal For the Defence of Moscow": null,
+ "Medal In Commemoration of the 800th Anniversary of Moscow": null,
+ "Ministry of Internal Affairs": {
+  "id": "Q6589202",
+  "label": "interior ministry"
+ },
+ "Ministry of Internal Affairs (Dinamo)": null,
+ "Moscow": {
+  "id": "Q649",
+  "label": "Moscow"
+ },
+ "Moscow Central Diameters": {
+  "id": "Q43289885",
+  "label": "Moscow Central Diameters"
+ },
+ "Moscow Metro": {
+  "id": "Q5499",
+  "label": "Moscow Metro"
+ },
+ "Moscow Railway": {
+  "id": "Q1765011",
+  "label": "Moscow Railway"
+ },
+ "Moscow churches": null,
+ "Moscow subway": {
+  "id": "Q5499",
+  "label": "Moscow Metro"
+ },
+ "Moscow university": {
+  "id": "Q13164",
+  "label": "Lomonosov Moscow State University"
+ },
+ "Moskov": {
+  "id": "Q649",
+  "label": "Moscow"
+ },
+ "Ostankino Tower": {
+  "id": "Q181324",
+  "label": "Ostankino Tower"
+ },
+ "Pablo Picasso": {
+  "id": "Q5593",
+  "label": "Pablo Picasso"
+ },
+ "Paul Cézanne": {
+  "id": "Q35548",
+  "label": "Paul Cézanne"
+ },
+ "Pushkin Museum": {
+  "id": "Q4872",
+  "label": "Pushkin Museum of Fine Arts"
+ },
+ "Saint Basil's Cathedral": {
+  "id": "Q129846",
+  "label": "St. Basil's Cathedral"
+ },
+ "Soviet State Committee of Defence": null,
+ "State Defense Committee": {
+  "id": "Q634190",
+  "label": "State Defense Committee"
+ },
+ "Zelenograd": {
+  "id": "Q207695",
+  "label": "Zelenograd"
+ },
+ "moscow": {
+  "id": "Q649",
+  "label": "Moscow"
+ },
+ "subway": {
+  "id": "Q244457",
+  "label": "Subway"
+ }
+}

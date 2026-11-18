@@ -1,11 +1,13 @@
 import itertools
+import json
 import re
+from collections import defaultdict
 
 import numpy as np
 import torch
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
-from . import config, kb, llm
+from . import config, graph, kb, llm
 
 STOP = set("the a an of and or in on at to for with by from is was are were be been as that this it its his her their "
            "has have had which who also".split())
@@ -45,8 +47,34 @@ class NLI:
 class Detector:
     def __init__(self):
         self.nli = NLI(config.NLI_MODEL)
+        self.claims = []
+        if config.MATCH == "graph":
+            with config.LINKED_FILE.open(encoding="utf-8") as f:
+                self.claims = [json.loads(line) for line in f]
 
     def find(self, results):
+        return self.find_graph(results) if config.MATCH == "graph" else self.find_gates(results)
+
+    def find_graph(self, results):
+        texts = defaultdict(list)
+        for i, r in enumerate(results):
+            texts[r["doc"]].append(i)
+        claims = []
+        for c in self.claims:
+            hits = [i for i in texts.get(c["source_ref"]["doc"], []) if c["evidence"] and c["evidence"] in results[i]["text"]]
+            if hits:
+                claims.append({**c, "result": hits[0]})
+        found = graph.conflicts(claims)
+        if not found:
+            return []
+        probs = self.nli.contradiction([(c["a"]["evidence"], c["b"]["evidence"]) for c in found])
+        side = lambda c: {"text": c["evidence"], "title": results[c["result"]]["title"],
+                          "url": results[c["result"]]["url"], "date": results[c["result"]]["date"], "value": c["value"]}
+        out = [{"a": side(c["a"]), "b": side(c["b"]), "subject": c["subject"], "attribute": c["attribute"],
+                "hint": c["hint"], "p_contradiction": round(p, 3), "match": "graph"} for c, p in zip(found, probs)]
+        return sorted(out, key=lambda c: -c["p_contradiction"])
+
+    def find_gates(self, results):
         sents = [(i, s) for i, r in enumerate(results) for s in kb.sentences(r["text"])]
         pairs = [(x, y) for x, y in itertools.combinations(sents, 2) if results[x[0]]["doc"] != results[y[0]]["doc"]]
         if not pairs:
