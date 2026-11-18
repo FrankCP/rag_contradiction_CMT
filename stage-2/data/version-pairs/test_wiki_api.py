@@ -1,4 +1,3 @@
-"""Usage: python stage-2\\data\\version-pairs\\test_wiki_api.py [--titles ...] [--start YYYY-MM-DD]"""
 import argparse
 import difflib
 import json
