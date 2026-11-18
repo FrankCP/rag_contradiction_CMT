@@ -55,8 +55,9 @@ def ask(q: Query):
     conflicts = state["detector"].find(results)
     t2 = time.time()
     context = "\n\n".join(f"[{i}] ({r['title']}) {r['text']}" for i, r in enumerate(results, 1))
-    if conflicts:
-        lines = [f"- \"{c['a']['text']}\" vs \"{c['b']['text']}\"" for c in conflicts[:5]]
+    real = [c for c in conflicts if c.get("hint", "conflict") == "conflict"]
+    if real:
+        lines = [f"- \"{c['a']['text']}\" vs \"{c['b']['text']}\"" for c in real[:5]]
         context += "\n\nConflicts found between sources:\n" + "\n".join(lines)
     try:
         answer = llm.chat([{"role": "system", "content": SYSTEM},
