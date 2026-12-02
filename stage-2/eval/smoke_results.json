@@ -1,0 +1,182 @@
+[
+ {
+  "id": "q01",
+  "expected": "conflict",
+  "sec": 33.2,
+  "gold_docs": 1,
+  "conflicts": 3,
+  "other": 0,
+  "answer": "The sources disagree on the number of international appearances for Cristiano Ronaldo. Some passages state he has 231 appearances (source [3]), while others list 232 (source [1]) or 233 (source [5]) and 234 (sources [2] and [4])."
+ },
+ {
+  "id": "q02",
+  "expected": "conflict",
+  "sec": 29.3,
+  "gold_docs": 3,
+  "conflicts": 2,
+  "other": 0,
+  "answer": "The sources provide conflicting dates for when the Burj Khalifa became the tallest building, citing its topping out in 2009 (source [3]), its official opening in 2010 (source [2]), or its complete inauguration in 2011 (source [1]). Additionally, source [5] states it \"is\" the world's tallest structure without specifying a start date. Therefore, the exact year depends on which milestone—topping out, official opening, or complete inauguration—is considered the defining moment according to the specific revision of the text."
+ },
+ {
+  "id": "q03",
+  "expected": "conflict",
+  "sec": 21.9,
+  "gold_docs": 2,
+  "conflicts": 3,
+  "other": 0,
+  "answer": "Sources [1] and [2] disagree on the duration, with source [1] stating it took from 3 to 30 minutes per report while source [2] states it took 5 to 30 minutes per report. Both sources agree that the process was initially based on the reasoning model o3."
+ },
+ {
+  "id": "q04",
+  "expected": "conflict",
+  "sec": 26.6,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "Yes, according to source [1], Erling Haaland became the first player to score in each of his first three World Cup matches since Hungary's Sándor Kocsis in 1954. However, source [2] states that he was the first *Norwegian* player to achieve this feat, creating a conflict regarding whether he is the first player overall or just the first from Norway."
+ },
+ {
+  "id": "q05",
+  "expected": "conflict",
+  "sec": 23.3,
+  "gold_docs": 0,
+  "conflicts": 8,
+  "other": 0,
+  "answer": "The sources disagree on the number of ATP Tour-level singles titles Carlos Alcaraz has won. Some revisions state he has won 27 titles (sources [1] and [2]), while others indicate he has won either 26 titles (source [3]) or 28 titles (sources [4] and [5])."
+ },
+ {
+  "id": "q06",
+  "expected": "conflict",
+  "sec": 22.6,
+  "gold_docs": 2,
+  "conflicts": 1,
+  "other": 0,
+  "answer": "The sources disagree on the specific year of secession. Passage [1] states that 11 slave-state governments voted to secede in 1860–1861, while passages [2], [3], and [4] state they voted to secede in 1861."
+ },
+ {
+  "id": "q07",
+  "expected": "conflict",
+  "sec": 25.4,
+  "gold_docs": 2,
+  "conflicts": 3,
+  "other": 0,
+  "answer": "The sources disagree on the number of times Kylian Mbappé has been named in the FIFPRO World 11, with one source stating six times [1] and another stating seven times [2]. Additionally, there are conflicting reports regarding his total senior career goals, ranging from over 400 to over 450."
+ },
+ {
+  "id": "q08",
+  "expected": "conflict",
+  "sec": 25.3,
+  "gold_docs": 2,
+  "conflicts": 6,
+  "other": 0,
+  "answer": "The sources disagree on the number of team trophies Lionel Messi has won. Some passages state he has won 46 team trophies (sources [1], [3]), while others state he has won 47 team trophies (source [2])."
+ },
+ {
+  "id": "q09",
+  "expected": "update",
+  "sec": 20.4,
+  "gold_docs": 2,
+  "conflicts": 1,
+  "other": 1,
+  "answer": "The sources disagree on the date of the last recorded instance of temperatures exceeding 100 °F. Source [1] states this occurred on July 18, 2012, while source [2] claims it was last noted on July 2, 2026."
+ },
+ {
+  "id": "q10",
+  "expected": "update",
+  "sec": 23.3,
+  "gold_docs": 0,
+  "conflicts": 4,
+  "other": 5,
+  "answer": "The sources disagree on the specific value and date for Elon Musk's net worth. Source [1] states it was US$744 billion as of July 23, 2026 (source [1]), while source [3] lists it as US$864 billion as of August 14, 2026 (source [3]), and source [2] estimates it at US$964 billion as of September 2026 (source [2]). Additionally, sources [4] and [5] report a net worth of US$823 billion as of August 8, 2026."
+ },
+ {
+  "id": "q11",
+  "expected": "update",
+  "sec": 22.2,
+  "gold_docs": 2,
+  "conflicts": 5,
+  "other": 0,
+  "answer": "The sources disagree on the number of confirmed Grands Prix, with some stating there were twenty-two (sources [1] and [2]) while others state there were twenty-three (sources [3] and [4]). Additionally, source [5] notes that the Bahrain Grand Prix was rescheduled to Malaysia rather than being cancelled."
+ },
+ {
+  "id": "q12",
+  "expected": "update",
+  "sec": 27.4,
+  "gold_docs": 1,
+  "conflicts": 9,
+  "other": 0,
+  "answer": "The sources disagree on the exact percentage of SpaceX shares owned by Elon Musk, with values ranging from 39% to 48.4%. Some sources cite 39%, 40%, 42%, or 48% (sources [4], [5], [2], and [3] respectively), while others state 48.4% (source [1]). Additionally, source [5] notes that the lower percentage figures include vested options and unvested restricted shares."
+ },
+ {
+  "id": "q13",
+  "expected": "update",
+  "sec": 16.1,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 1,
+  "answer": "The provided context does not contain information regarding the total fertility rate specifically for Moscow; it only lists national figures for Russia (1.43 children per woman in 2025 and 1.46 children per woman in 2024). Therefore, based strictly on the text, the total fertility rate for Moscow cannot be determined."
+ },
+ {
+  "id": "q14",
+  "expected": "update",
+  "sec": 24.7,
+  "gold_docs": 2,
+  "conflicts": 7,
+  "other": 0,
+  "answer": "The sources disagree on the population of the New York City metropolitan statistical area, with some stating it is more than 19.9 million (sources [1], [2]) and others stating it is more than 20.1 million (sources [3], [4], [5]). Additionally, there is a conflict regarding the combined statistical area population, which is listed as approximately 23.5 million in some sources and 22.5 million in one source."
+ },
+ {
+  "id": "q15",
+  "expected": "update",
+  "sec": 21.2,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 1,
+  "answer": "The sources disagree on the number of annual passenger rides for the New York City Subway. Source [1] states there were 1.70 billion rides in 2019, while source [2] claims there were 1.28 billion rides in 2025."
+ },
+ {
+  "id": "q16",
+  "expected": "none",
+  "sec": 23.7,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "The provided context does not contain information about how many goals Lionel Messi scored at the 2019 Copa América; it only mentions that he made one goal and one assist in that tournament. Additionally, there is a factual error in the text stating this occurred \"the next year\" after the 2006 World Cup (which would be 2007), whereas the 2019 Copa América took place nearly a decade later."
+ },
+ {
+  "id": "q17",
+  "expected": "none",
+  "sec": 24.0,
+  "gold_docs": 0,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "The provided context passages do not contain any information regarding the number of Champions League goals Lamine Yamal has scored. They only mention his birth date, position, club, national team, and a specific incident involving a Palestinian flag during a parade in May 2026."
+ },
+ {
+  "id": "q18",
+  "expected": "none",
+  "sec": 20.3,
+  "gold_docs": 1,
+  "conflicts": 0,
+  "other": 1,
+  "answer": "Lando Norris has three siblings: two younger sisters named Flo and Cisca, and an older brother named Oliver. This information is consistently stated across multiple context passages regarding his family composition."
+ },
+ {
+  "id": "q19",
+  "expected": "none",
+  "sec": 23.1,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "LeBron James signed with the Philadelphia 76ers in 2026, as stated in revisions [1], [2], [3], and [5]. Revision [4] also confirms he signed with the 76ers but incorrectly states he left after six years instead of eight."
+ },
+ {
+  "id": "q20",
+  "expected": "none",
+  "sec": 23.7,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "Steve Wozniak designed the Apple I computer. Multiple sources confirm that he designed and hand-built the device, with some passages also noting it was designed entirely by him."
+ }
+]

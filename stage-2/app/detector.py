@@ -48,12 +48,16 @@ class Detector:
     def __init__(self):
         self.nli = NLI(config.NLI_MODEL)
         self.claims = []
-        if config.MATCH == "graph":
+        self.mode = config.MATCH
+        if self.mode == "graph" and not config.LINKED_FILE.exists():
+            print(f"[detector] {config.LINKED_FILE.name} not found, using gates")
+            self.mode = "gates"
+        if self.mode == "graph":
             with config.LINKED_FILE.open(encoding="utf-8") as f:
                 self.claims = [json.loads(line) for line in f]
 
     def find(self, results):
-        return self.find_graph(results) if config.MATCH == "graph" else self.find_gates(results)
+        return self.find_graph(results) if self.mode == "graph" else self.find_gates(results)
 
     def find_graph(self, results):
         texts = defaultdict(list)

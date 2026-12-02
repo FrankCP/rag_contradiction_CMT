@@ -1,0 +1,30 @@
+# Exclude everything by default
+**
+
+# Required build files
+!Dockerfile
+!requirements.txt
+
+# Application Python files
+!app/
+!app/*.py
+
+# Evaluation scripts and JSON files
+!eval/
+!eval/*.py
+!eval/*.json
+
+# Explicit exclusions
+app/data
+app/data/**
+app/data_full
+app/data_full/**
+eval/ckpts
+eval/ckpts/**
+**/__pycache__
+**/__pycache__/**
+**/*.pyc
+**/*.log
+**/.venv
+**/.env
+**/.env.*

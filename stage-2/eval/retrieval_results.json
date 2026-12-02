@@ -1,0 +1,362 @@
+[
+ {
+  "id": "q01",
+  "expected": "conflict",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 15.53
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 1,
+   "both": false,
+   "graph_added": 2,
+   "sec": 14.83
+  }
+ },
+ {
+  "id": "q02",
+  "expected": "conflict",
+  "hybrid": {
+   "hit": true,
+   "sides": 3,
+   "both": true,
+   "graph_added": 0,
+   "sec": 16.53
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 3,
+   "both": true,
+   "graph_added": 1,
+   "sec": 16.3
+  }
+ },
+ {
+  "id": "q03",
+  "expected": "conflict",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 13.72
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 2,
+   "sec": 13.85
+  }
+ },
+ {
+  "id": "q04",
+  "expected": "conflict",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 19.15
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 18.78
+  }
+ },
+ {
+  "id": "q05",
+  "expected": "conflict",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 14.22
+  },
+  "ppr": {
+   "hit": false,
+   "sides": 0,
+   "both": false,
+   "graph_added": 2,
+   "sec": 14.21
+  }
+ },
+ {
+  "id": "q06",
+  "expected": "conflict",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 15.79
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 1,
+   "sec": 15.52
+  }
+ },
+ {
+  "id": "q07",
+  "expected": "conflict",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 16.97
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 2,
+   "sec": 12.4
+  }
+ },
+ {
+  "id": "q08",
+  "expected": "conflict",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 5.96
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 2,
+   "sec": 13.63
+  }
+ },
+ {
+  "id": "q09",
+  "expected": "update",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 12.98
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 13.46
+  }
+ },
+ {
+  "id": "q10",
+  "expected": "update",
+  "hybrid": {
+   "hit": false,
+   "sides": 0,
+   "both": false,
+   "graph_added": 0,
+   "sec": 12.64
+  },
+  "ppr": {
+   "hit": false,
+   "sides": 0,
+   "both": false,
+   "graph_added": 2,
+   "sec": 12.65
+  }
+ },
+ {
+  "id": "q11",
+  "expected": "update",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 13.53
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 1,
+   "sec": 13.8
+  }
+ },
+ {
+  "id": "q12",
+  "expected": "update",
+  "hybrid": {
+   "hit": true,
+   "sides": 1,
+   "both": false,
+   "graph_added": 0,
+   "sec": 6.46
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 1,
+   "both": false,
+   "graph_added": 1,
+   "sec": 14.26
+  }
+ },
+ {
+  "id": "q13",
+  "expected": "update",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 16.4
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 16.48
+  }
+ },
+ {
+  "id": "q14",
+  "expected": "update",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 15.84
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 15.59
+  }
+ },
+ {
+  "id": "q15",
+  "expected": "update",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 13.42
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 13.23
+  }
+ },
+ {
+  "id": "q16",
+  "expected": "none",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 15.7
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 2,
+   "sec": 16.09
+  }
+ },
+ {
+  "id": "q17",
+  "expected": "none",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 16.85
+  },
+  "ppr": {
+   "hit": false,
+   "sides": 0,
+   "both": false,
+   "graph_added": 2,
+   "sec": 16.4
+  }
+ },
+ {
+  "id": "q18",
+  "expected": "none",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 13.16
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 1,
+   "both": false,
+   "graph_added": 2,
+   "sec": 13.24
+  }
+ },
+ {
+  "id": "q19",
+  "expected": "none",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 15.87
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 16.14
+  }
+ },
+ {
+  "id": "q20",
+  "expected": "none",
+  "hybrid": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 0,
+   "sec": 15.26
+  },
+  "ppr": {
+   "hit": true,
+   "sides": 2,
+   "both": true,
+   "graph_added": 1,
+   "sec": 15.21
+  }
+ }
+]

@@ -1,0 +1,173 @@
+[
+ {
+  "id": "q01",
+  "expected": "conflict",
+  "sec": 18.9,
+  "gold_docs": 2,
+  "conflicts": 6,
+  "other": 0,
+  "answer": "The sources disagree on the number of international appearances for Cristiano Ronaldo. Some passages state he has 231 appearances (source [3]), while others list 232 (sources [1], [4]) or 233 (source [5]). One source mentions 234 appearances (source [2])."
+ },
+ {
+  "id": "q03",
+  "expected": "conflict",
+  "sec": 10.3,
+  "gold_docs": 2,
+  "conflicts": 1,
+  "other": 0,
+  "answer": "The sources disagree on the initial duration of a ChatGPT deep research report, with one stating it took from 3 to 30 minutes per report [1] and another stating it took 5 to 30 minutes per report [2]. The context does not provide information on the current time required for these reports."
+ },
+ {
+  "id": "q04",
+  "expected": "conflict",
+  "sec": 11.6,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "Yes, according to source [1], Erling Haaland became the first player to score in each of his first three World Cup matches since Hungary's Sándor Kocsis in 1954. However, source [2] states that he was the first *Norwegian* player to achieve this feat, creating a conflict regarding whether he is the first player overall or just the first from Norway."
+ },
+ {
+  "id": "q05",
+  "expected": "conflict",
+  "sec": 10.7,
+  "gold_docs": 2,
+  "conflicts": 15,
+  "other": 0,
+  "answer": "The sources disagree on the number of ATP Tour-level singles titles Carlos Alcaraz has won, with values ranging from 26 to 29. Source [3] states he has won 26 titles, while sources [1] and [2] state 27, source [5] states 28, and source [4] states 29. Additionally, there are conflicting reports regarding his ATP Masters 1000 titles, which are listed as either eight or nine across the different revisions."
+ },
+ {
+  "id": "q06",
+  "expected": "conflict",
+  "sec": 9.5,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "The provided context does not give a single specific year for when all slave states voted to secede; instead, it offers conflicting or incomplete information across different passages. Passage [1] states that 11 slave-state governments voted to secede in \"1860–1861,\" while passage [2] specifies the voting occurred in \"1861.\" Additionally, passage [3] mentions that these states declared secession and joined the Confederacy in order to preserve slavery during the Civil War of 1861–1865."
+ },
+ {
+  "id": "q07",
+  "expected": "conflict",
+  "sec": 9.3,
+  "gold_docs": 2,
+  "conflicts": 2,
+  "other": 1,
+  "answer": "The sources disagree on the number of times Kylian Mbappé has been named in the FIFPRO World 11, with one source stating six times [1] and another stating seven times [2]. Additionally, there is a conflict regarding his total senior career goals, with one source citing over 400 [5] and another citing over 450 [2]."
+ },
+ {
+  "id": "q08",
+  "expected": "conflict",
+  "sec": 9.3,
+  "gold_docs": 2,
+  "conflicts": 3,
+  "other": 0,
+  "answer": "The sources disagree on the number of team trophies Lionel Messi has won. Some passages state he has won 46 team trophies (sources [1], [3], [4]), while others state he has won 47 team trophies (sources [2])."
+ },
+ {
+  "id": "q09",
+  "expected": "update",
+  "sec": 7.3,
+  "gold_docs": 2,
+  "conflicts": 1,
+  "other": 1,
+  "answer": "The sources disagree on when extreme summer heat exceeding 100 °F was last noted in New York City. Source [1] states this occurred on July 18, 2012, while source [2] claims it happened on July 2, 2026."
+ },
+ {
+  "id": "q10",
+  "expected": "update",
+  "sec": 9.6,
+  "gold_docs": 0,
+  "conflicts": 8,
+  "other": 3,
+  "answer": "The sources disagree on Elon Musk's net worth, citing different values depending on the date and revision. According to source [1], it was US$744 billion as of July 23, 2026; source [5] states it was US$997 billion as of July 4, 2026; source [3] and [4] list it as US$864 billion as of August 14, 2026; and source [2] estimates US$964 billion as of September 2026."
+ },
+ {
+  "id": "q11",
+  "expected": "update",
+  "sec": 7.5,
+  "gold_docs": 2,
+  "conflicts": 2,
+  "other": 0,
+  "answer": "The sources disagree on the number of confirmed Grands Prix. Sources [1] and [2] state that cancelling both the Bahrain and Saudi Arabian Grands Prix reduces the count to twenty-two, while sources [3] and [4] state that only the Saudi Arabian Grand Prix was cancelled, reducing the count to twenty-three."
+ },
+ {
+  "id": "q12",
+  "expected": "update",
+  "sec": 10.7,
+  "gold_docs": 1,
+  "conflicts": 9,
+  "other": 0,
+  "answer": "The sources disagree on the exact percentage of outstanding shares Elon Musk owns, listing values of 40%, 42%, 48%, and 48.4% across different revisions. All sources agree that he controls 85% of the voting power via his super-voting stock."
+ },
+ {
+  "id": "q13",
+  "expected": "update",
+  "sec": 9.8,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 1,
+  "answer": "The provided context does not contain information about the total fertility rate specifically for Moscow; it only lists national figures for Russia (1.43 children per woman in 2025 and 1.46 children per woman in 2024). Therefore, based strictly on the text, the answer to the question regarding Moscow's specific rate is not available."
+ },
+ {
+  "id": "q14",
+  "expected": "update",
+  "sec": 11.0,
+  "gold_docs": 2,
+  "conflicts": 7,
+  "other": 0,
+  "answer": "The sources disagree on the population of the New York City metropolitan statistical area, with some stating it is more than 19.9 million (sources [1], [2]) and others stating it is more than 20.1 million (sources [3], [4], [5]). Additionally, there are conflicting figures for the combined statistical area, with values of approximately 23.5 million (sources [1], [2], [4], [5]) versus 22.5 million (source [3])."
+ },
+ {
+  "id": "q15",
+  "expected": "update",
+  "sec": 8.6,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 1,
+  "answer": "The sources disagree on the number of annual passenger rides for the New York City Subway. Source [1] states there were 1.70 billion rides in 2019, while source [2] claims there were 1.28 billion rides in 2025."
+ },
+ {
+  "id": "q16",
+  "expected": "none",
+  "sec": 9.3,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "The provided context does not contain information regarding the number of goals Lionel Messi scored at the 2019 Copa América; it only mentions his goal and assist contributions in passages [1] and [2]. Therefore, based strictly on the given text, the answer cannot be determined."
+ },
+ {
+  "id": "q17",
+  "expected": "none",
+  "sec": 9.5,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "According to the provided context, Lamine Yamal has scored 14 goals in the UEFA Champions League. Both passages [4] and [5] confirm this specific tally, noting that he became the highest-scoring teenager in competition history after reaching this number."
+ },
+ {
+  "id": "q18",
+  "expected": "none",
+  "sec": 7.9,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "According to the provided context passages [1], [2], [3], and [4], Lando Norris has three siblings: two younger sisters named Flo and Cisca, and an older brother named Oliver. Passage [5] confirms that he was educated with his brother Oliver."
+ },
+ {
+  "id": "q19",
+  "expected": "none",
+  "sec": 9.1,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "Based on the provided context passages, LeBron James signed with the Philadelphia 76ers in 2026. Passages [1], [2], [3], and [5] all confirm he joined the 76ers that year, while passage [4] also notes he signed with the 76ers but incorrectly states his tenure with the Lakers was six years instead of eight."
+ },
+ {
+  "id": "q20",
+  "expected": "none",
+  "sec": 8.3,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "Steve Wozniak designed the Apple I computer. Multiple sources confirm that he designed it and hand-built it entirely or as a prototype."
+ }
+]

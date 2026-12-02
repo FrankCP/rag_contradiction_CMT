@@ -1,18 +1,19 @@
+import json
+import os
+from pathlib import Path
+
 import requests
 import streamlit as st
 
-SERVER = "http://localhost:8000"
-EXAMPLES = ["How many World Cup goals has Messi scored?", "How many administrative okrugs does Moscow have?",
-            "How many lines does the Moscow Metro have?", "When did Messi join Inter Miami?"]
+SERVER = os.getenv("API_URL", "http://localhost:8000")
+DEMO = Path(__file__).resolve().parent.parent / "eval" / "demo_questions.json"
+EXAMPLES = [q["question"] for q in json.loads(DEMO.read_text(encoding="utf-8"))] if DEMO.exists() else []
 
 st.set_page_config(page_title="Contradiction-aware RAG", layout="centered")
 st.title("Contradiction-aware RAG v0.1")
 
-query = st.text_input("Question", value=st.session_state.get("query", ""))
-cols = st.columns(len(EXAMPLES))
-for col, ex in zip(cols, EXAMPLES):
-    if col.button(ex, use_container_width=True):
-        query = ex
+pick = st.selectbox("Demo question", [""] + EXAMPLES) if EXAMPLES else ""
+query = st.text_input("Question", value=pick)
 
 if query:
     with st.spinner("Searching, checking for conflicts, answering..."):

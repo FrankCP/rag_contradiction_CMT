@@ -1,0 +1,182 @@
+[
+ {
+  "id": "q01",
+  "expected": "conflict",
+  "sec": 8.8,
+  "gold_docs": 2,
+  "conflicts": 6,
+  "other": 0,
+  "answer": "The sources disagree on the number of international appearances for Cristiano Ronaldo. Some passages state he has 231 appearances (source [3]), while others list 232 (sources [1], [4]) or 233 (source [5]). One source mentions 234 appearances (source [2])."
+ },
+ {
+  "id": "q02",
+  "expected": "conflict",
+  "sec": 8.2,
+  "gold_docs": 3,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "The sources disagree on the specific date when the Burj Khalifa became the tallest building. Passage [3] and [5] state it was the tallest since topping out in 2009, while passage [1] claims it has held the record since its complete inauguration in 2011, and passage [2] specifies an official opening in 2010."
+ },
+ {
+  "id": "q03",
+  "expected": "conflict",
+  "sec": 8.0,
+  "gold_docs": 2,
+  "conflicts": 1,
+  "other": 0,
+  "answer": "The sources disagree on the duration of a ChatGPT deep research report. Source [1] states it takes from 3 to 30 minutes per report, while source [2] claims it takes 5 to 30 minutes per report. Both sources agree that the process was initially based on the reasoning model o3."
+ },
+ {
+  "id": "q04",
+  "expected": "conflict",
+  "sec": 9.8,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "Yes, according to source [1], Erling Haaland became the first player to score in each of his first three World Cup matches since Hungary's Sándor Kocsis in 1954. However, source [2] states that he was only the first *Norwegian* player to achieve this feat, creating a conflict regarding whether he is the first overall or just the first from Norway."
+ },
+ {
+  "id": "q05",
+  "expected": "conflict",
+  "sec": 9.8,
+  "gold_docs": 2,
+  "conflicts": 15,
+  "other": 0,
+  "answer": "The sources disagree on the number of ATP Tour-level singles titles Carlos Alcaraz has won, with values ranging from 26 to 29. Source [3] states he has won 26 titles, while sources [1] and [2] state 27, source [5] states 28, and source [4] states 29."
+ },
+ {
+  "id": "q06",
+  "expected": "conflict",
+  "sec": 8.8,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "The provided contexts state that the slave-state governments voted to secede in both \"1860–1861\" and specifically in \"1861\". Source [1] gives the range 1860–1861, while sources [2], [3], and [4] specify the year as 1861."
+ },
+ {
+  "id": "q07",
+  "expected": "conflict",
+  "sec": 9.5,
+  "gold_docs": 2,
+  "conflicts": 2,
+  "other": 1,
+  "answer": "The sources disagree on the number of times Kylian Mbappé has been named to the FIFPRO World 11, with one source stating six times (source [1]) and another stating seven times (source [2]). Therefore, the exact count cannot be determined from the provided text due to this conflict."
+ },
+ {
+  "id": "q08",
+  "expected": "conflict",
+  "sec": 9.7,
+  "gold_docs": 2,
+  "conflicts": 3,
+  "other": 0,
+  "answer": "The sources disagree on the number of team trophies Lionel Messi has won; some passages state he has won 46 trophies (sources [1], [3], [4]), while others state he has won 47 trophies (sources [2]). Source [5] does not specify a total trophy count but notes his victories in specific tournaments."
+ },
+ {
+  "id": "q09",
+  "expected": "update",
+  "sec": 7.6,
+  "gold_docs": 2,
+  "conflicts": 1,
+  "other": 1,
+  "answer": "The sources disagree on the date of the last recorded instance of extreme summer heat exceeding 100 °F in New York City. Source [1] states this occurred on July 18, 2012, while source [2] claims it was last noted on July 2, 2026."
+ },
+ {
+  "id": "q10",
+  "expected": "update",
+  "sec": 9.1,
+  "gold_docs": 0,
+  "conflicts": 8,
+  "other": 3,
+  "answer": "The provided sources list conflicting net worth estimates for Elon Musk depending on the date and revision number. Specifically, Forbes estimates range from US$744 billion as of July 23, 2026, to US$997 billion as of July 4, 2026, with other values including US$864 billion (August 14, 2026) and US$964 billion (September 2026). Because the sources disagree on these specific figures, no single net worth value can be definitively stated."
+ },
+ {
+  "id": "q11",
+  "expected": "update",
+  "sec": 7.9,
+  "gold_docs": 2,
+  "conflicts": 2,
+  "other": 0,
+  "answer": "The sources disagree on the number of confirmed Grands Prix. Sources [1] and [2] state that cancelling both the Bahrain and Saudi Arabian Grands Prix reduces the count to twenty-two, while sources [3] and [4] indicate that only the Saudi Arabian Grand Prix was cancelled, reducing the count to twenty-three."
+ },
+ {
+  "id": "q12",
+  "expected": "update",
+  "sec": 12.6,
+  "gold_docs": 1,
+  "conflicts": 9,
+  "other": 0,
+  "answer": "The sources disagree on the exact percentage of outstanding shares Elon Musk owns, listing values of 40%, 42%, 48%, and 48.4%. Additionally, some sources specify that his 40% ownership figure includes vested options and unvested restricted shares."
+ },
+ {
+  "id": "q13",
+  "expected": "update",
+  "sec": 11.1,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 1,
+  "answer": "The provided context does not contain information regarding the total fertility rate specifically for Moscow; it only lists national figures for Russia (1.43 children per woman in 2025 and 1.46 children per woman in 2024). Therefore, based strictly on the text, the answer to the question about Moscow's specific rate cannot be determined."
+ },
+ {
+  "id": "q14",
+  "expected": "update",
+  "sec": 9.4,
+  "gold_docs": 2,
+  "conflicts": 7,
+  "other": 0,
+  "answer": "The sources disagree on the population of the New York City metropolitan statistical area, with some stating \"more than 19.9 million\" (sources [1], [2]) and others stating \"more than 20.1 million\" (sources [3], [4], [5]). Additionally, there is a conflict regarding the combined statistical area population between \"approximately 23.5 million\" and \"approximately 22.5 million.\""
+ },
+ {
+  "id": "q15",
+  "expected": "update",
+  "sec": 8.2,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 1,
+  "answer": "The sources disagree on the number of annual passenger rides for the New York City Subway. Source [1] states there were 1.70 billion rides in 2019, while source [2] claims there were 1.28 billion rides in 2025."
+ },
+ {
+  "id": "q16",
+  "expected": "none",
+  "sec": 13.8,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "The provided context does not contain information about how many goals Lionel Messi scored at the 2019 Copa América; it only mentions that he made one goal and one assist in that tournament. Additionally, there is a factual error in the text where the year following the 2006 World Cup is incorrectly stated as 2019 instead of 2015."
+ },
+ {
+  "id": "q17",
+  "expected": "none",
+  "sec": 8.1,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "According to both context passages [4] and [5], Lamine Yamal has scored 14 goals in the UEFA Champions League. Both sources state that he became the highest-scoring teenager in competition history after reaching this tally."
+ },
+ {
+  "id": "q18",
+  "expected": "none",
+  "sec": 7.8,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "According to the provided context passages [1], [2], [3], and [4], Lando Norris has three siblings: two younger sisters named Flo and Cisca, and an older brother named Oliver. Passage [5] confirms that he was educated with his brother Oliver."
+ },
+ {
+  "id": "q19",
+  "expected": "none",
+  "sec": 9.1,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "According to sources [1], [2], and [3], LeBron James signed with the Philadelphia 76ers in 2026. Source [4] also indicates he signed with the 76ers that year but incorrectly states his tenure with the Lakers was six years instead of eight."
+ },
+ {
+  "id": "q20",
+  "expected": "none",
+  "sec": 9.3,
+  "gold_docs": 2,
+  "conflicts": 0,
+  "other": 0,
+  "answer": "Steve Wozniak designed the Apple I computer. Multiple sources confirm that he designed and hand-built the device entirely or in collaboration with others for its first product release."
+ }
+]

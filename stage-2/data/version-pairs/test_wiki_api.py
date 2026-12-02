@@ -1,5 +1,6 @@
 import argparse
 import difflib
+import html
 import json
 import os
 import re
@@ -45,12 +46,59 @@ def revision(revid):
     return data["query"]["pages"][0]["revisions"][0]
 
 
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December"]
+MONEY = {"us$": "US$", "usd": "US$", "gbp": "£", "£": "£", "euro": "€", "eur": "€", "€": "€", "inr": "₹", "jpy": "¥",
+         "rub": "₽", "cad": "CA$", "aud": "A$"}
+KEEP_TEXT = {"lang", "small", "nowrap", "nobr", "abbr", "em", "smaller", "big", "noitalic", "transl", "ill"}
+DATES = {"start date", "end date", "birth date", "death date", "start date and age", "birth date and age",
+         "death date and age", "dts"}
+
+
+def date_text(parts):
+    nums = [p for p in parts if p.strip().isdigit()][:3]
+    if not nums:
+        return ""
+    y = nums[0]
+    m = MONTHS[int(nums[1]) - 1] + " " if len(nums) > 1 and 1 <= int(nums[1]) <= 12 else ""
+    d = f"{int(nums[2])}, " if len(nums) > 2 and m else ""
+    return f"{m}{d}{y}"
+
+
+def template(m):
+    parts = [p.strip() for p in m.group(1).split("|")]
+    name, args = parts[0].lower().strip(), [p for p in parts[1:] if "=" not in p]
+    named = dict(p.split("=", 1) for p in parts[1:] if "=" in p)
+    if name in ("as of", "asof"):
+        lead = "as of" if named.get("lc", "").strip() else "As of"
+        return f"{lead} {date_text(args)}".strip()
+    if name in MONEY and args:
+        return f"{MONEY[name]}{args[0]}"
+    if name in ("convert", "cvt") and len(args) >= 2:
+        return f"{args[0]} {args[1]}"
+    if name in DATES:
+        return date_text(args)
+    if name in ("circa", "c."):
+        return f"c. {args[0]}" if args else "c."
+    if name in ("nbsp", "snd", "spaced ndash"):
+        return " " if name == "nbsp" else " – "
+    if name in ("ndash", "mdash"):
+        return "–" if name == "ndash" else "—"
+    if name in KEEP_TEXT and args:
+        return args[-1]
+    if name in ("val", "formatnum") and args:
+        return args[0]
+    return ""
+
+
 def clean(wikitext):
     t = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>", "", wikitext, flags=re.S)
     for _ in range(3):
-        t = re.sub(r"\{\{[^{}]*\}\}", "", t)
+        t = re.sub(r"\{\{([^{}]*)\}\}", template, t)
+    t = re.sub(r"\{\{[^{}]*$|^[^{}]*\}\}", "", t)
     t = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", t)
-    t = re.sub(r"'{2,}|<[^>]+>", "", t)
+    t = re.sub(r"'{2,}|<[^>]+>", "", html.unescape(t))
+    t = re.sub(r"\s+([,.;:])", r"\1", t)
     return re.sub(r"\s+", " ", t).strip()
 
 

@@ -49,11 +49,12 @@ class Reranker:
 
 
 class HybridIndex:
-    def __init__(self, chunks):
+    def __init__(self, chunks, graph=None):
         self.chunks = chunks
         self.bm25 = BM25([c["text"] for c in chunks])
         self.matrix = self._dense()
         self.reranker = Reranker(config.RERANKER) if config.RERANKER.lower() != "none" else None
+        self.graph = graph
 
     def _dense(self):
         fp = kb.fingerprint()
@@ -66,12 +67,16 @@ class HybridIndex:
         np.savez(config.INDEX_FILE, matrix=m, fingerprint=np.array(fp))
         return m
 
-    def search(self, query, k=config.TOP_K):
+    def search(self, query, k=config.TOP_K, mode=None):
         q = np.asarray(llm.embed([query])[0], dtype=np.float32)
         q /= np.linalg.norm(q)
         fused = rrf(self.matrix @ q, self.bm25.scores(query))
-        cand = list(np.argsort(-fused)[:config.CANDIDATES])
+        cand = [int(i) for i in np.argsort(-fused)[:config.CANDIDATES]]
         if self.reranker:
             order = np.argsort(-self.reranker.scores(query, [self.chunks[i]["text"] for i in cand]))
             cand = [cand[j] for j in order]
-        return [{**self.chunks[i], "score": round(float(fused[i]), 4)} for i in cand[:k]]
+        top = cand[:k]
+        if (mode or config.RETRIEVE) == "ppr" and self.graph:
+            top = self.graph.expand(query, cand, k)
+        return [{**self.chunks[i], "score": round(float(fused[i]), 4), "via": "hybrid" if i in cand[:k] else "graph"}
+                for i in top]

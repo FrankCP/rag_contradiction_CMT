@@ -1,6 +1,17 @@
+# Python environment and cache
 .venv/
 __pycache__/
 *.pyc
+
+# Model checkpoints
 stage-2/eval/ckpts/
+
+# Generated indexes and datasets
 stage-2/app/data/index.npz
-stage-2/app/data/index.npz
+stage-2/app/data_full/
+stage-2/data/version-pairs/candidates_v2.jsonl
+
+# Local environment variables
+.env
+.env.*
+!.env.example

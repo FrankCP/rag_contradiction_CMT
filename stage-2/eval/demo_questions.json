@@ -1,0 +1,329 @@
+[
+ {
+  "id": "q01",
+  "question": "How many international appearances does Cristiano Ronaldo have?",
+  "article": "Cristiano Ronaldo",
+  "docs": [
+   "Cristiano Ronaldo@1362297332",
+   "Cristiano Ronaldo@1362298077"
+  ],
+  "expected": "conflict",
+  "gold_pairs": [
+   "1362298077-1"
+  ],
+  "gold_labels": [
+   "contradiction"
+  ]
+ },
+ {
+  "id": "q02",
+  "question": "Since when has the Burj Khalifa been the tallest building in the world?",
+  "article": "Burj Khalifa",
+  "docs": [
+   "Burj Khalifa@1367809157",
+   "Burj Khalifa@1370829823",
+   "Burj Khalifa@1370831706"
+  ],
+  "expected": "conflict",
+  "gold_pairs": [
+   "1370829823-10",
+   "1370831706-11"
+  ],
+  "gold_labels": [
+   "contradiction",
+   "contradiction"
+  ]
+ },
+ {
+  "id": "q03",
+  "question": "How long does a ChatGPT deep research report take?",
+  "article": "ChatGPT",
+  "docs": [
+   "ChatGPT@1370277328",
+   "ChatGPT@1370472346"
+  ],
+  "expected": "conflict",
+  "gold_pairs": [
+   "1370472346-4"
+  ],
+  "gold_labels": [
+   "contradiction"
+  ]
+ },
+ {
+  "id": "q04",
+  "question": "Was Erling Haaland the first player since Sándor Kocsis to score in each of his first three World Cup matches?",
+  "article": "Erling Haaland",
+  "docs": [
+   "Erling Haaland@1361955353",
+   "Erling Haaland@1361956227"
+  ],
+  "expected": "conflict",
+  "gold_pairs": [
+   "1361956227-2"
+  ],
+  "gold_labels": [
+   "contradiction"
+  ]
+ },
+ {
+  "id": "q05",
+  "question": "How many ATP Tour-level singles titles has Carlos Alcaraz won?",
+  "article": "Carlos Alcaraz",
+  "docs": [
+   "Carlos Alcaraz@1384512345",
+   "Carlos Alcaraz@1384514671"
+  ],
+  "expected": "conflict",
+  "gold_pairs": [
+   "1384514671-28"
+  ],
+  "gold_labels": [
+   "contradiction"
+  ]
+ },
+ {
+  "id": "q06",
+  "question": "In which year did the slave states vote to secede from the United States?",
+  "article": "United States",
+  "docs": [
+   "United States@1373850617",
+   "United States@1373850835"
+  ],
+  "expected": "conflict",
+  "gold_pairs": [
+   "1373850835-18"
+  ],
+  "gold_labels": [
+   "contradiction"
+  ]
+ },
+ {
+  "id": "q07",
+  "question": "How many times has Kylian Mbappé been named in the FIFPRO World 11?",
+  "article": "Kylian Mbappé",
+  "docs": [
+   "Kylian Mbappé@1384849070",
+   "Kylian Mbappé@1384850236"
+  ],
+  "expected": "conflict",
+  "gold_pairs": [
+   "1384850236-31"
+  ],
+  "gold_labels": [
+   "contradiction"
+  ]
+ },
+ {
+  "id": "q08",
+  "question": "How many team trophies has Lionel Messi won?",
+  "article": "Lionel Messi",
+  "docs": [
+   "Lionel Messi@1377825441",
+   "Lionel Messi@1377825934"
+  ],
+  "expected": "conflict",
+  "gold_pairs": [
+   "1377825934-27"
+  ],
+  "gold_labels": [
+   "contradiction"
+  ]
+ },
+ {
+  "id": "q09",
+  "question": "When was extreme summer heat in New York City last noted?",
+  "article": "New York City",
+  "docs": [
+   "New York City@1366981651",
+   "New York City@1367292487"
+  ],
+  "expected": "update",
+  "gold_pairs": [
+   "1367292487-2"
+  ],
+  "gold_labels": [
+   "temporal_update"
+  ]
+ },
+ {
+  "id": "q10",
+  "question": "What is Elon Musk's net worth according to Forbes?",
+  "article": "Elon Musk",
+  "docs": [
+   "Elon Musk@1363007146",
+   "Elon Musk@1363207948",
+   "Elon Musk@1363619380",
+   "Elon Musk@1363762095"
+  ],
+  "expected": "update",
+  "gold_pairs": [
+   "1363207948-4",
+   "1363762095-5"
+  ],
+  "gold_labels": [
+   "temporal_update",
+   "temporal_update"
+  ]
+ },
+ {
+  "id": "q11",
+  "question": "How many Grands Prix are confirmed for the 2026 Formula One World Championship?",
+  "article": "2026 Formula One World Championship",
+  "docs": [
+   "2026 Formula One World Championship@1366784525",
+   "2026 Formula One World Championship@1367134960"
+  ],
+  "expected": "update",
+  "gold_pairs": [
+   "1367134960-11"
+  ],
+  "gold_labels": [
+   "temporal_update"
+  ]
+ },
+ {
+  "id": "q12",
+  "question": "What percentage of SpaceX shares does Elon Musk own?",
+  "article": "SpaceX",
+  "docs": [
+   "SpaceX@1369380090",
+   "SpaceX@1369381379"
+  ],
+  "expected": "update",
+  "gold_pairs": [
+   "1369381379-9"
+  ],
+  "gold_labels": [
+   "temporal_update"
+  ]
+ },
+ {
+  "id": "q13",
+  "question": "What is the total fertility rate in Moscow?",
+  "article": "Moscow",
+  "docs": [
+   "Moscow@1383089166",
+   "Moscow@1384302864"
+  ],
+  "expected": "update",
+  "gold_pairs": [
+   "1384302864-19"
+  ],
+  "gold_labels": [
+   "temporal_update"
+  ]
+ },
+ {
+  "id": "q14",
+  "question": "How many people live in the New York City metropolitan statistical area?",
+  "article": "New York City",
+  "docs": [
+   "New York City@1378810911",
+   "New York City@1379108747"
+  ],
+  "expected": "update",
+  "gold_pairs": [
+   "1379108747-10"
+  ],
+  "gold_labels": [
+   "temporal_update"
+  ]
+ },
+ {
+  "id": "q15",
+  "question": "How many passenger rides does the New York City Subway have per year?",
+  "article": "New York City",
+  "docs": [
+   "New York City@1372904285",
+   "New York City@1373003129"
+  ],
+  "expected": "update",
+  "gold_pairs": [
+   "1373003129-7"
+  ],
+  "gold_labels": [
+   "temporal_update"
+  ]
+ },
+ {
+  "id": "q16",
+  "question": "How many goals did Messi score at the 2019 Copa América?",
+  "article": "Lionel Messi",
+  "docs": [
+   "Lionel Messi@1362049209",
+   "Lionel Messi@1362089112"
+  ],
+  "expected": "none",
+  "gold_pairs": [
+   "1362089112-3"
+  ],
+  "gold_labels": [
+   "paraphrase"
+  ]
+ },
+ {
+  "id": "q17",
+  "question": "How many Champions League goals has Lamine Yamal scored?",
+  "article": "Lamine Yamal",
+  "docs": [
+   "Lamine Yamal@1384815013",
+   "Lamine Yamal@1384816350"
+  ],
+  "expected": "none",
+  "gold_pairs": [
+   "1384816350-22"
+  ],
+  "gold_labels": [
+   "paraphrase"
+  ]
+ },
+ {
+  "id": "q18",
+  "question": "How many siblings does Lando Norris have?",
+  "article": "Lando Norris",
+  "docs": [
+   "Lando Norris@1372793117",
+   "Lando Norris@1372794983"
+  ],
+  "expected": "none",
+  "gold_pairs": [
+   "1372794983-8"
+  ],
+  "gold_labels": [
+   "paraphrase"
+  ]
+ },
+ {
+  "id": "q19",
+  "question": "Which team did LeBron James sign with in 2026?",
+  "article": "LeBron James",
+  "docs": [
+   "LeBron James@1384054420",
+   "LeBron James@1384119858"
+  ],
+  "expected": "none",
+  "gold_pairs": [
+   "1384119858-19"
+  ],
+  "gold_labels": [
+   "partial_overlap"
+  ]
+ },
+ {
+  "id": "q20",
+  "question": "Who designed the Apple I computer?",
+  "article": "Apple Inc.",
+  "docs": [
+   "Apple Inc.@1362549643",
+   "Apple Inc.@1362581929"
+  ],
+  "expected": "none",
+  "gold_pairs": [
+   "1362581929-11"
+  ],
+  "gold_labels": [
+   "partial_overlap"
+  ]
+ }
+]
